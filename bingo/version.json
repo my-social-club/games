@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.11",
-    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.11/Bingo.exe",
-    "sha256":  "7c0e18960621fcbb0f175a116b1d73374faca783006102f18a0dcedd3de44113",
-    "notes":  "Recent changes:\n1.0.11: Adds an optional Bonus Ball (B): a bonus number is drawn\n        before each game, and a bingo completed by that exact ball\n        wins the bonus.\n1.0.10: Adds Hot Balls: between games (or press H) see the balls\n        called most tonight. Skip Unused now keeps the shuffle intact,\n        so passed-over balls still count toward hot balls.\n1.0.9: Update messages now list everything new since your version, not\n        just the latest release.\n1.0.8: The New Game prompt now says Start the next game. A game\n        finished with Skip Unused is no longer called in progress.",
+    "version":  "1.0.12",
+    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.12/Bingo.exe",
+    "sha256":  "18b43cab0109bc95a75ff1b53df743a9f414a4083d2b103d60c8607e18a2d00c",
+    "notes":  "Recent changes:\n1.0.12: Bonus Ball is now set for the whole night once the first ball\n        is drawn. When a game ends on its bonus ball, the bonus is won\n        and there are no more bonus balls that night.\n1.0.11: Adds an optional Bonus Ball (B): a bonus number is drawn\n        before each game, and a bingo completed by that exact ball\n        wins the bonus.\n1.0.10: Adds Hot Balls: between games (or press H) see the balls\n        called most tonight. Skip Unused now keeps the shuffle intact,\n        so passed-over balls still count toward hot balls.\n1.0.9: Update messages now list everything new since your version, not\n        just the latest release.",
     "history":  [
+                    {
+                        "version":  "1.0.12",
+                        "notes":  "Bonus Ball is now set for the whole night once the first ball is drawn. When a game ends on its bonus ball, the bonus is won and there are no more bonus balls that night."
+                    },
                     {
                         "version":  "1.0.11",
                         "notes":  "Adds an optional Bonus Ball (B): a bonus number is drawn before each game, and a bingo completed by that exact ball wins the bonus."
