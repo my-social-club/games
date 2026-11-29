@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.6",
-    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.6/Bingo.exe",
-    "sha256":  "8c5e0846357488fbec871268e1f0cc736a78f3ab098dfb948554cbdb8d56d3a0",
-    "notes":  "Double Line now counts any two lines (all 66 ways). Adds the Field Goal pattern."
+    "version":  "1.0.7",
+    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.7/Bingo.exe",
+    "sha256":  "e72c9f16b2ab84d0b50e3d5ae6240706853ecda52162cbc19cb4373b4dc2f9bc",
+    "notes":  "Adds Skip Unused: for patterns that cannot use every letter (like Four Corners), only the useful balls are called."
 }
