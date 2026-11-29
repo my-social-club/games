@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.5",
-    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.5/Bingo.exe",
-    "sha256":  "96f29e49c183829105c6d876d3446b3fdef18dc4ac4ea884f9dff0f7f45c07f5",
-    "notes":  "When following a session, changing a game\u0027s pattern now offers to save it to the session too"
+    "version":  "1.0.6",
+    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.6/Bingo.exe",
+    "sha256":  "8c5e0846357488fbec871268e1f0cc736a78f3ab098dfb948554cbdb8d56d3a0",
+    "notes":  "Double Line now counts any two lines (all 66 ways). Adds the Field Goal pattern."
 }
