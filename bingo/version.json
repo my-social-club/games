@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.14",
-    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.14/Bingo.exe",
-    "sha256":  "cf606e109d48f6ff6ad775e6b7aad5e0828ed57bb5072af7135c060c063a8adc",
-    "notes":  "Recent changes:\n1.0.14: The recovery file is now encrypted and only holds balls\n        already called, so nobody can peek at upcoming balls or change\n        a game. A changed file is refused.\n1.0.13: A game\u0027s bonus ball can no longer be re-drawn: turning Bonus\n        Ball off and on, or Restart Game, gives the same ball. Only\n        the next game gets a new one.\n1.0.12: Bonus Ball is now set for the whole night once the first ball\n        is drawn. When a game ends on its bonus ball, the bonus is won\n        and there are no more bonus balls that night.\n1.0.11: Adds an optional Bonus Ball (B): a bonus number is drawn\n        before each game, and a bingo completed by that exact ball\n        wins the bonus.",
+    "version":  "1.0.15",
+    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.15/Bingo.exe",
+    "sha256":  "178458e4f776d83b87dbabc5b21aa5149007a84083785084aa5c1253549b5512",
+    "notes":  "Recent changes:\n1.0.15: Fixes the pattern list in Help, which showed its first row of\n        patterns as a table header.\n1.0.14: The recovery file is now encrypted and only holds balls\n        already called, so nobody can peek at upcoming balls or change\n        a game. A changed file is refused.\n1.0.13: A game\u0027s bonus ball can no longer be re-drawn: turning Bonus\n        Ball off and on, or Restart Game, gives the same ball. Only\n        the next game gets a new one.\n1.0.12: Bonus Ball is now set for the whole night once the first ball\n        is drawn. When a game ends on its bonus ball, the bonus is won\n        and there are no more bonus balls that night.",
     "history":  [
+                    {
+                        "version":  "1.0.15",
+                        "notes":  "Fixes the pattern list in Help, which showed its first row of patterns as a table header."
+                    },
                     {
                         "version":  "1.0.14",
                         "notes":  "The recovery file is now encrypted and only holds balls already called, so nobody can peek at upcoming balls or change a game. A changed file is refused."
