@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.4",
-    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.4/Bingo.exe",
-    "sha256":  "bbb27d70b47fbba0b75877040540deba0f120cb7ea49fa574b32d4cde4431402",
-    "notes":  "Fixes the Help screen (F1), which was empty in 1.0.3"
+    "version":  "1.0.5",
+    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.5/Bingo.exe",
+    "sha256":  "96f29e49c183829105c6d876d3446b3fdef18dc4ac4ea884f9dff0f7f45c07f5",
+    "notes":  "When following a session, changing a game\u0027s pattern now offers to save it to the session too"
 }
