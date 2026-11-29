@@ -1,6 +1,40 @@
 {
-    "version":  "1.0.8",
-    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.8/Bingo.exe",
-    "sha256":  "f073aa963db5ee8d1493845e062a0e11a5c3e8f9b49c25fec243073e3cb57877",
-    "notes":  "The New Game prompt now says Start the next game. A game finished with Skip Unused is no longer called in progress."
+    "version":  "1.0.9",
+    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.9/Bingo.exe",
+    "sha256":  "c7eebca22653368774a526c41b594b547614e5008520df2bb7ca30e4dcbf0a9e",
+    "notes":  "Recent changes:\n1.0.9: Update messages now list everything new since your version, not\n        just the latest release.\n1.0.8: The New Game prompt now says Start the next game. A game\n        finished with Skip Unused is no longer called in progress.\n1.0.7: Adds Skip Unused: for patterns that cannot use every letter\n        (like Four Corners), only the useful balls are called.\n1.0.6: Double Line now counts any two lines (all 66 ways). Adds the\n        Field Goal pattern.",
+    "history":  [
+                    {
+                        "version":  "1.0.9",
+                        "notes":  "Update messages now list everything new since your version, not just the latest release."
+                    },
+                    {
+                        "version":  "1.0.8",
+                        "notes":  "The New Game prompt now says Start the next game. A game finished with Skip Unused is no longer called in progress."
+                    },
+                    {
+                        "version":  "1.0.7",
+                        "notes":  "Adds Skip Unused: for patterns that cannot use every letter (like Four Corners), only the useful balls are called."
+                    },
+                    {
+                        "version":  "1.0.6",
+                        "notes":  "Double Line now counts any two lines (all 66 ways). Adds the Field Goal pattern."
+                    },
+                    {
+                        "version":  "1.0.5",
+                        "notes":  "When following a session, changing a game\u0027s pattern now offers to save it to the session too"
+                    },
+                    {
+                        "version":  "1.0.4",
+                        "notes":  "Fixes the Help screen (F1), which was empty in 1.0.3"
+                    },
+                    {
+                        "version":  "1.0.3",
+                        "notes":  "The winning pattern can no longer be changed once a ball has been drawn"
+                    },
+                    {
+                        "version":  "1.0.1",
+                        "notes":  "First release with automatic updates"
+                    }
+                ]
 }
