@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.10",
-    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.10/Bingo.exe",
-    "sha256":  "043526af4ebc8280d6078959a093440e9076adadc39855769f5c6dcc9a89bc0b",
-    "notes":  "Recent changes:\n1.0.10: Adds Hot Balls: between games (or press H) see the balls\n        called most tonight. Skip Unused now keeps the shuffle intact,\n        so passed-over balls still count toward hot balls.\n1.0.9: Update messages now list everything new since your version, not\n        just the latest release.\n1.0.8: The New Game prompt now says Start the next game. A game\n        finished with Skip Unused is no longer called in progress.\n1.0.7: Adds Skip Unused: for patterns that cannot use every letter\n        (like Four Corners), only the useful balls are called.",
+    "version":  "1.0.11",
+    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.11/Bingo.exe",
+    "sha256":  "7c0e18960621fcbb0f175a116b1d73374faca783006102f18a0dcedd3de44113",
+    "notes":  "Recent changes:\n1.0.11: Adds an optional Bonus Ball (B): a bonus number is drawn\n        before each game, and a bingo completed by that exact ball\n        wins the bonus.\n1.0.10: Adds Hot Balls: between games (or press H) see the balls\n        called most tonight. Skip Unused now keeps the shuffle intact,\n        so passed-over balls still count toward hot balls.\n1.0.9: Update messages now list everything new since your version, not\n        just the latest release.\n1.0.8: The New Game prompt now says Start the next game. A game\n        finished with Skip Unused is no longer called in progress.",
     "history":  [
+                    {
+                        "version":  "1.0.11",
+                        "notes":  "Adds an optional Bonus Ball (B): a bonus number is drawn before each game, and a bingo completed by that exact ball wins the bonus."
+                    },
                     {
                         "version":  "1.0.10",
                         "notes":  "Adds Hot Balls: between games (or press H) see the balls called most tonight. Skip Unused now keeps the shuffle intact, so passed-over balls still count toward hot balls."
