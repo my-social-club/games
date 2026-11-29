@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.2",
-    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.2/Bingo.exe",
-    "sha256":  "dc378c10f70800f04fd535e36a3ab5e1caaef42769831e2e299cba85638534c1",
-    "notes":  "Automatic updates"
+    "version":  "1.0.3",
+    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.3/Bingo.exe",
+    "sha256":  "ab6a5d0257ddb75b4647da1bfa274a8acdd0ff45a9f9cf7e8c28202e43a10332",
+    "notes":  "The winning pattern can no longer be changed once a ball has been drawn"
 }
