@@ -1,8 +1,12 @@
 {
-    "release":  "2.4.3",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.3/Show_Me_The_Money.exe",
-    "sha256":  "47a45bc00a559d6a64d6e5a2f9ed4cb27112940e7a250e6658ec8fa43f5cfe43",
+    "release":  "2.4.4",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.4/Show_Me_The_Money.exe",
+    "sha256":  "fbe56791a7c7dc66f8959314ddbe98e5a896a927ec4323f2fdeae4947b8401a4",
     "releases":  [
+                     {
+                         "version":  "2.4.4",
+                         "notes":  "Running out the deck now shows every card correctly on the card grid and the last cards called, without flashing."
+                     },
                      {
                          "version":  "2.4.3",
                          "notes":  "The Extend Display button now switches between extend and duplicate: duplicate hides the players\u0027 display, extend shows it on the second monitor."
@@ -25,7 +29,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "The Extend Display button now switches between extend and duplicate: duplicate hides the players\u0027 display, extend shows it on the second monitor. (version 2.4.3)"
+                        "notes":  "Running out the deck now shows every card correctly on the card grid and the last cards called, without flashing. (version 2.4.4)"
                     },
                     {
                         "version":  "399",
