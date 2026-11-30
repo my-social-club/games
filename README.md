@@ -67,7 +67,7 @@ Each player has one or more "sheets": three or more playing cards coupled togeth
 - **Game reminders.**  Notes for particular games, shown by clicking the game number.
 - **Recovery.**  Every card drawn is saved.  If the program is closed or the PC restarts, the game can be recovered, and you can go back to any earlier game.
 - **Keyboard shortcuts** for everything (F5 start/stop, F8 new game, F11 full screen, F7 statistics, F1 help).
-- **Fair draws.**  Balls are shuffled with Windows' cryptographic random number generator.
+- **Fair draws.**  Cards are shuffled with Windows' cryptographic random number generator.
 
 Download: [Show Me The Money releases](https://github.com/jeckels/games/releases?q=Show+Me+The+Money)<br>
 Support: smtmhelp@gmail.com
