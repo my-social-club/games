@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.21",
-    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.21/Bingo.exe",
-    "sha256":  "7495d90d6a16ebda8f44e888ad8512192089f445530a1c632b4f919b1f6f73ab",
-    "notes":  "Recent changes:\n1.0.21: Release notes now wrap properly in the update message.\n1.0.20: Bingo now only runs on approved PCs. A new PC gets a 7-day\n        trial; after that, email mfbbhelp@gmail.com with your hall\n        name and the code Bingo shows to get access.\n1.0.19: The update prompt now has Update Now and Later buttons instead\n        of Yes and No.\n1.0.18: Bingo.exe now shows its version, company and description in\n        Windows file properties.",
+    "version":  "1.0.22",
+    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.22/Bingo.exe",
+    "sha256":  "6fdaa00080f1174fd1915ee2619410932f7616210df22c36c3aff5ad2803c681",
+    "notes":  "Recent changes:\n1.0.22: If Bingo won\u0027t start when you need it, an emergency code from\n        us lets it run 7 more days (Enter Code)\n1.0.21: Release notes now wrap properly in the update message.\n1.0.20: Bingo now only runs on approved PCs. A new PC gets a 7-day\n        trial; after that, email mfbbhelp@gmail.com with your hall\n        name and the code Bingo shows to get access.\n1.0.19: The update prompt now has Update Now and Later buttons instead\n        of Yes and No.",
     "history":  [
+                    {
+                        "version":  "1.0.22",
+                        "notes":  "If Bingo won\u0027t start when you need it, an emergency code from us lets it run 7 more days (Enter Code)"
+                    },
                     {
                         "version":  "1.0.21",
                         "notes":  "Release notes now wrap properly in the update message."
