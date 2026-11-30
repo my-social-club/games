@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.20",
-    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.20/Bingo.exe",
-    "sha256":  "b2378e9b9613508ecb285a381e7b705652dcbbd60ac36b55dfca0f2e4e2f8a06",
-    "notes":  "Recent changes:\n1.0.20: Bingo now only runs on approved PCs. A new PC gets a 7-day\n        trial; after that, email mfbbhelp@gmail.com with your hall\n        name and the code Bingo shows to get access.\n1.0.19: The update prompt now has Update Now and Later buttons instead\n        of Yes and No.\n1.0.18: Bingo.exe now shows its version, company and description in\n        Windows file properties.\n1.0.17: Closing and reopening Bingo before the night\u0027s first ball now\n        keeps the same game and bonus ball, so the bonus ball can\u0027t be\n        re-drawn that way.",
+    "version":  "1.0.21",
+    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.21/Bingo.exe",
+    "sha256":  "7495d90d6a16ebda8f44e888ad8512192089f445530a1c632b4f919b1f6f73ab",
+    "notes":  "Recent changes:\n1.0.21: Release notes now wrap properly in the update message.\n1.0.20: Bingo now only runs on approved PCs. A new PC gets a 7-day\n        trial; after that, email mfbbhelp@gmail.com with your hall\n        name and the code Bingo shows to get access.\n1.0.19: The update prompt now has Update Now and Later buttons instead\n        of Yes and No.\n1.0.18: Bingo.exe now shows its version, company and description in\n        Windows file properties.",
     "history":  [
+                    {
+                        "version":  "1.0.21",
+                        "notes":  "Release notes now wrap properly in the update message."
+                    },
                     {
                         "version":  "1.0.20",
                         "notes":  "Bingo now only runs on approved PCs. A new PC gets a 7-day trial; after that, email mfbbhelp@gmail.com with your hall name and the code Bingo shows to get access."
