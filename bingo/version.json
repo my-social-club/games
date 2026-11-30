@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.30",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.30/Bingo.exe",
-    "sha256":  "86a07fc5517e24a1d558cb2d7f94331b2ea69bc2f3b13ad3d76fa2491c279e64",
-    "notes":  "Recent changes:\n1.0.30: The help now explains recovery after a power cut, and running\n        Bingo from a USB stick.\n1.0.29: The Bonus Ball and Skip Unused buttons now say On or Off, so\n        it is easy to see whether they are turned on.\n1.0.28: During a runout the mouse pointer shows an hourglass, and goes\n        back to normal when the runout is over.\n1.0.27: A runout is now the end of its game: looking back with\n        Previous Game shows the game as it was when Runout was\n        pressed. The Runout question is also easier to read.",
+    "version":  "1.0.31",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.31/Bingo.exe",
+    "sha256":  "8f841afcd91c0341692fa8218898f70caa97d62a8a12b00a967a3830f0927c44",
+    "notes":  "Recent changes:\n1.0.31: Skip Unused and Bonus Ball are now set for each game when you\n        pick its pattern (and saved with each game in a session). The\n        board starts each game lit and drops the balls at the first\n        draw.\n1.0.30: The help now explains recovery after a power cut, and running\n        Bingo from a USB stick.\n1.0.29: The Bonus Ball and Skip Unused buttons now say On or Off, so\n        it is easy to see whether they are turned on.\n1.0.28: During a runout the mouse pointer shows an hourglass, and goes\n        back to normal when the runout is over.",
     "history":  [
+                    {
+                        "version":  "1.0.31",
+                        "notes":  "Skip Unused and Bonus Ball are now set for each game when you pick its pattern (and saved with each game in a session). The board starts each game lit and drops the balls at the first draw."
+                    },
                     {
                         "version":  "1.0.30",
                         "notes":  "The help now explains recovery after a power cut, and running Bingo from a USB stick."
