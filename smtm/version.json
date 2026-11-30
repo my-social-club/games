@@ -1,8 +1,12 @@
 {
-    "release":  "2.4.2",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.2/Show_Me_The_Money.exe",
-    "sha256":  "dce8990547b4a70caa30828eab918ce2f3d9ede5784f147559955456fd09873b",
+    "release":  "2.4.3",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.3/Show_Me_The_Money.exe",
+    "sha256":  "47a45bc00a559d6a64d6e5a2f9ed4cb27112940e7a250e6658ec8fa43f5cfe43",
     "releases":  [
+                     {
+                         "version":  "2.4.3",
+                         "notes":  "The Extend Display button now switches between extend and duplicate: duplicate hides the players\u0027 display, extend shows it on the second monitor."
+                     },
                      {
                          "version":  "2.4.2",
                          "notes":  "The help now explains recovery after a power cut, and running the game from a USB stick."
@@ -21,7 +25,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "The help now explains recovery after a power cut, and running the game from a USB stick. (version 2.4.2)"
+                        "notes":  "The Extend Display button now switches between extend and duplicate: duplicate hides the players\u0027 display, extend shows it on the second monitor. (version 2.4.3)"
                     },
                     {
                         "version":  "399",
