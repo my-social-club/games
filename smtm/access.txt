@@ -1,3 +1,0 @@
-smtm-access 1
-# Show Me The Money PCs approved to run: one-way hashes of their codes. Kept by Approve.bat.
-5e81f94b1e84f9ed062c14fc059191eddd43bd0cf71d20d3c0aae76f938c6615
