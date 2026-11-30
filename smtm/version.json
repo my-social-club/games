@@ -1,8 +1,12 @@
 {
-    "release":  "2.4.1",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.1/Show_Me_The_Money.exe",
-    "sha256":  "d19d0f8734af764f1da92eee5adc58bbd2becd746ab903e5c74d426d0f27764b",
+    "release":  "2.4.2",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.2/Show_Me_The_Money.exe",
+    "sha256":  "dce8990547b4a70caa30828eab918ce2f3d9ede5784f147559955456fd09873b",
     "releases":  [
+                     {
+                         "version":  "2.4.2",
+                         "notes":  "The help now explains recovery after a power cut, and running the game from a USB stick."
+                     },
                      {
                          "version":  "2.4.1",
                          "notes":  "Updates and downloads now come from github.com/my-social-club/games."
@@ -17,7 +21,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "Updates and downloads now come from github.com/my-social-club/games. (version 2.4.1)"
+                        "notes":  "The help now explains recovery after a power cut, and running the game from a USB stick. (version 2.4.2)"
                     },
                     {
                         "version":  "399",
