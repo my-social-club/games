@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.32",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.32/Bingo.exe",
-    "sha256":  "bae537618ff56a1a5a992cdaa52a594704e6f08633b3e86a8e3698556084e82d",
-    "notes":  "Recent changes:\n1.0.32: Once the night\u0027s first ball is drawn, tonight\u0027s session is\n        locked: it can\u0027t be changed or switched until the program\n        starts fresh. Use Copy to make a changed version for another\n        night.\n1.0.31: Skip Unused and Bonus Ball are now set for each game when you\n        pick its pattern (and saved with each game in a session). The\n        board starts each game lit and drops the balls at the first\n        draw.\n1.0.30: The help now explains recovery after a power cut, and running\n        Bingo from a USB stick.\n1.0.29: The Bonus Ball and Skip Unused buttons now say On or Off, so\n        it is easy to see whether they are turned on.",
+    "version":  "1.0.33",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.33/Bingo.exe",
+    "sha256":  "aac8cd0e4a165eefeac2fdc1479d20fff1df1f98b1fbcbd8fe71ce21d54b5701",
+    "notes":  "Recent changes:\n1.0.33: Session games are fully scripted: Pattern only changes games\n        not in a session. New Double Bingo pattern. A bonus game\u0027s\n        first draw now reveals the bonus ball and flies it to its\n        place before the first ball.\n1.0.32: Once the night\u0027s first ball is drawn, tonight\u0027s session is\n        locked: it can\u0027t be changed or switched until the program\n        starts fresh. Use Copy to make a changed version for another\n        night.\n1.0.31: Skip Unused and Bonus Ball are now set for each game when you\n        pick its pattern (and saved with each game in a session). The\n        board starts each game lit and drops the balls at the first\n        draw.\n1.0.30: The help now explains recovery after a power cut, and running\n        Bingo from a USB stick.",
     "history":  [
+                    {
+                        "version":  "1.0.33",
+                        "notes":  "Session games are fully scripted: Pattern only changes games not in a session. New Double Bingo pattern. A bonus game\u0027s first draw now reveals the bonus ball and flies it to its place before the first ball."
+                    },
                     {
                         "version":  "1.0.32",
                         "notes":  "Once the night\u0027s first ball is drawn, tonight\u0027s session is locked: it can\u0027t be changed or switched until the program starts fresh. Use Copy to make a changed version for another night."
