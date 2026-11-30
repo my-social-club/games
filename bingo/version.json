@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.18",
-    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.18/Bingo.exe",
-    "sha256":  "f390fca45c33567b7953cef72b17f750a80453a6471cdd6a69d91dfd9908de8d",
-    "notes":  "Recent changes:\n1.0.18: Bingo.exe now shows its version, company and description in\n        Windows file properties.\n1.0.17: Closing and reopening Bingo before the night\u0027s first ball now\n        keeps the same game and bonus ball, so the bonus ball can\u0027t be\n        re-drawn that way.\n1.0.16: Adds Stick Bingo: no pattern to cover, just keep drawing until\n        someone calls bingo (a winner is possible after 3 balls).\n1.0.15: Fixes the pattern list in Help, which showed its first row of\n        patterns as a table header.",
+    "version":  "1.0.19",
+    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.19/Bingo.exe",
+    "sha256":  "712c84f075c3c8a5afc595ef195989ba11ac0d0ca0d6966fbaf3aea456730c14",
+    "notes":  "Recent changes:\n1.0.19: The update prompt now has Update Now and Later buttons instead\n        of Yes and No.\n1.0.18: Bingo.exe now shows its version, company and description in\n        Windows file properties.\n1.0.17: Closing and reopening Bingo before the night\u0027s first ball now\n        keeps the same game and bonus ball, so the bonus ball can\u0027t be\n        re-drawn that way.\n1.0.16: Adds Stick Bingo: no pattern to cover, just keep drawing until\n        someone calls bingo (a winner is possible after 3 balls).",
     "history":  [
+                    {
+                        "version":  "1.0.19",
+                        "notes":  "The update prompt now has Update Now and Later buttons instead of Yes and No."
+                    },
                     {
                         "version":  "1.0.18",
                         "notes":  "Bingo.exe now shows its version, company and description in Windows file properties."
