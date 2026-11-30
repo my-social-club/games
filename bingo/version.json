@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.23",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.23/Bingo.exe",
-    "sha256":  "c3434f7d4d470f440f525251c8464b674fd4eec6486d2b33f28e59377af2514d",
-    "notes":  "Recent changes:\n1.0.23: Updates and downloads now come from\n        github.com/my-social-club/games.\n1.0.22: If Bingo won\u0027t start when you need it, an emergency code from\n        us lets it run 7 more days (Enter Code)\n1.0.21: Release notes now wrap properly in the update message.\n1.0.20: Bingo now only runs on approved PCs. A new PC gets a 7-day\n        trial; after that, email mfbbhelp@gmail.com with your hall\n        name and the code Bingo shows to get access.",
+    "version":  "1.0.24",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.24/Bingo.exe",
+    "sha256":  "9ad7cec25d1ca1d76706febb005ba84bf15aaad69d416c0948ef54d1bd89c278",
+    "notes":  "Recent changes:\n1.0.24: Help now explains how to install Bingo on a new computer.\n1.0.23: Updates and downloads now come from\n        github.com/my-social-club/games.\n1.0.22: If Bingo won\u0027t start when you need it, an emergency code from\n        us lets it run 7 more days (Enter Code)\n1.0.21: Release notes now wrap properly in the update message.",
     "history":  [
+                    {
+                        "version":  "1.0.24",
+                        "notes":  "Help now explains how to install Bingo on a new computer."
+                    },
                     {
                         "version":  "1.0.23",
                         "notes":  "Updates and downloads now come from github.com/my-social-club/games."
