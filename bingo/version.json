@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.26",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.26/Bingo.exe",
-    "sha256":  "875c9fafc906d188851258cf12279ba10b8ab1ea98d2ccfc6414cd70845f372a",
-    "notes":  "Recent changes:\n1.0.26: New Runout button (R): once a winner is possible, it draws the\n        rest of the balls one a second, with everything else locked.\n        Runout balls don\u0027t count toward hot balls or the bonus.\n1.0.25: The bonus ball stays hidden until the game\u0027s first ball is\n        drawn, so nobody can see it before the game starts.\n1.0.24: Help now explains how to install Bingo on a new computer.\n1.0.23: Updates and downloads now come from\n        github.com/my-social-club/games.",
+    "version":  "1.0.27",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.27/Bingo.exe",
+    "sha256":  "c33f15330ba65a5c1c47dad5283ed4357b671a453bee97f7a2cbdc9f31a6c237",
+    "notes":  "Recent changes:\n1.0.27: A runout is now the end of its game: looking back with\n        Previous Game shows the game as it was when Runout was\n        pressed. The Runout question is also easier to read.\n1.0.26: New Runout button (R): once a winner is possible, it draws the\n        rest of the balls one a second, with everything else locked.\n        Runout balls don\u0027t count toward hot balls or the bonus.\n1.0.25: The bonus ball stays hidden until the game\u0027s first ball is\n        drawn, so nobody can see it before the game starts.\n1.0.24: Help now explains how to install Bingo on a new computer.",
     "history":  [
+                    {
+                        "version":  "1.0.27",
+                        "notes":  "A runout is now the end of its game: looking back with Previous Game shows the game as it was when Runout was pressed. The Runout question is also easier to read."
+                    },
                     {
                         "version":  "1.0.26",
                         "notes":  "New Runout button (R): once a winner is possible, it draws the rest of the balls one a second, with everything else locked. Runout balls don\u0027t count toward hot balls or the bonus."
