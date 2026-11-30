@@ -1,8 +1,12 @@
 {
-    "release":  "2.4.5",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.5/Show_Me_The_Money.exe",
-    "sha256":  "3a09689b361042ff8476a4df92c40d0f1f9fd324d8cb28daf26c274f5dfb180a",
+    "release":  "2.4.6",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.6/Show_Me_The_Money.exe",
+    "sha256":  "f12f93efe1016f190d9b5eb5d744e63fa7a9aad7b92a355092f516dce3c7dd29",
     "releases":  [
+                     {
+                         "version":  "2.4.6",
+                         "notes":  "Approved PCs are now shared with Bingo: a PC approved for one game runs both."
+                     },
                      {
                          "version":  "2.4.5",
                          "notes":  "The View menu\u0027s Full Screen item now has the same name every time."
@@ -33,7 +37,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "The View menu\u0027s Full Screen item now has the same name every time. (version 2.4.5)"
+                        "notes":  "Approved PCs are now shared with Bingo: a PC approved for one game runs both. (version 2.4.6)"
                     },
                     {
                         "version":  "399",
