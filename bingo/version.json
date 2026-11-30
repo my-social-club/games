@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.31",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.31/Bingo.exe",
-    "sha256":  "8f841afcd91c0341692fa8218898f70caa97d62a8a12b00a967a3830f0927c44",
-    "notes":  "Recent changes:\n1.0.31: Skip Unused and Bonus Ball are now set for each game when you\n        pick its pattern (and saved with each game in a session). The\n        board starts each game lit and drops the balls at the first\n        draw.\n1.0.30: The help now explains recovery after a power cut, and running\n        Bingo from a USB stick.\n1.0.29: The Bonus Ball and Skip Unused buttons now say On or Off, so\n        it is easy to see whether they are turned on.\n1.0.28: During a runout the mouse pointer shows an hourglass, and goes\n        back to normal when the runout is over.",
+    "version":  "1.0.32",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.32/Bingo.exe",
+    "sha256":  "bae537618ff56a1a5a992cdaa52a594704e6f08633b3e86a8e3698556084e82d",
+    "notes":  "Recent changes:\n1.0.32: Once the night\u0027s first ball is drawn, tonight\u0027s session is\n        locked: it can\u0027t be changed or switched until the program\n        starts fresh. Use Copy to make a changed version for another\n        night.\n1.0.31: Skip Unused and Bonus Ball are now set for each game when you\n        pick its pattern (and saved with each game in a session). The\n        board starts each game lit and drops the balls at the first\n        draw.\n1.0.30: The help now explains recovery after a power cut, and running\n        Bingo from a USB stick.\n1.0.29: The Bonus Ball and Skip Unused buttons now say On or Off, so\n        it is easy to see whether they are turned on.",
     "history":  [
+                    {
+                        "version":  "1.0.32",
+                        "notes":  "Once the night\u0027s first ball is drawn, tonight\u0027s session is locked: it can\u0027t be changed or switched until the program starts fresh. Use Copy to make a changed version for another night."
+                    },
                     {
                         "version":  "1.0.31",
                         "notes":  "Skip Unused and Bonus Ball are now set for each game when you pick its pattern (and saved with each game in a session). The board starts each game lit and drops the balls at the first draw."
