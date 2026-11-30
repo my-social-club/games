@@ -1,9 +1,20 @@
 {
-    "version":  "399",
-    "url":  "https://github.com/jeckels/games/releases/download/smtm-v399/Show_Me_The_Money.exe",
-    "sha256":  "df73d966a2736d1d0f4aedf58417672958ad4fd056a8fd92db40e5ac40c7f8cb",
+    "release":  "2.4.0",
+    "url":  "https://github.com/jeckels/games/releases/download/smtm-v2.4.0/Show_Me_The_Money.exe",
+    "sha256":  "477053ad5bfe2c878debc5b213037d2e298c35d32c66d755742bcb177f8c4ddf",
+    "releases":  [
+                     {
+                         "version":  "2.4.0",
+                         "notes":  "Version numbers now match the other games: this is version 2.4.0."
+                     }
+                 ],
+    "version":  "400",
     "notes":  "This version is a single program file, which this copy can\u0027t\ninstall itself. Answer No, then download\nShow_Me_The_Money.exe from github.com/jeckels/games/releases\n(the newest Show Me The Money release) and copy it over\nShow_Me_The_Money.exe in the game\u0027s folder.",
     "history":  [
+                    {
+                        "version":  "400",
+                        "notes":  "Version numbers now match the other games: this is version 2.4.0. (version 2.4.0)"
+                    },
                     {
                         "version":  "399",
                         "notes":  "The update question\u0027s buttons now say Update Now and Later."
