@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.33",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.33/Bingo.exe",
-    "sha256":  "aac8cd0e4a165eefeac2fdc1479d20fff1df1f98b1fbcbd8fe71ce21d54b5701",
-    "notes":  "Recent changes:\n1.0.33: Session games are fully scripted: Pattern only changes games\n        not in a session. New Double Bingo pattern. A bonus game\u0027s\n        first draw now reveals the bonus ball and flies it to its\n        place before the first ball.\n1.0.32: Once the night\u0027s first ball is drawn, tonight\u0027s session is\n        locked: it can\u0027t be changed or switched until the program\n        starts fresh. Use Copy to make a changed version for another\n        night.\n1.0.31: Skip Unused and Bonus Ball are now set for each game when you\n        pick its pattern (and saved with each game in a session). The\n        board starts each game lit and drops the balls at the first\n        draw.\n1.0.30: The help now explains recovery after a power cut, and running\n        Bingo from a USB stick.",
+    "version":  "1.0.34",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.34/Bingo.exe",
+    "sha256":  "f81a9811acd98f65f49d9864e482bc8e8a7ff81333dd6b5928062278a0c588e2",
+    "notes":  "Recent changes:\n1.0.34: Approved PCs are now shared with Show Me The Money: a PC\n        approved for one game runs both.\n1.0.33: Session games are fully scripted: Pattern only changes games\n        not in a session. New Double Bingo pattern. A bonus game\u0027s\n        first draw now reveals the bonus ball and flies it to its\n        place before the first ball.\n1.0.32: Once the night\u0027s first ball is drawn, tonight\u0027s session is\n        locked: it can\u0027t be changed or switched until the program\n        starts fresh. Use Copy to make a changed version for another\n        night.\n1.0.31: Skip Unused and Bonus Ball are now set for each game when you\n        pick its pattern (and saved with each game in a session). The\n        board starts each game lit and drops the balls at the first\n        draw.",
     "history":  [
+                    {
+                        "version":  "1.0.34",
+                        "notes":  "Approved PCs are now shared with Show Me The Money: a PC approved for one game runs both."
+                    },
                     {
                         "version":  "1.0.33",
                         "notes":  "Session games are fully scripted: Pattern only changes games not in a session. New Double Bingo pattern. A bonus game\u0027s first draw now reveals the bonus ball and flies it to its place before the first ball."
