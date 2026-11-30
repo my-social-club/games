@@ -1,8 +1,12 @@
 {
-    "release":  "2.4.4",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.4/Show_Me_The_Money.exe",
-    "sha256":  "fbe56791a7c7dc66f8959314ddbe98e5a896a927ec4323f2fdeae4947b8401a4",
+    "release":  "2.4.5",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.5/Show_Me_The_Money.exe",
+    "sha256":  "3a09689b361042ff8476a4df92c40d0f1f9fd324d8cb28daf26c274f5dfb180a",
     "releases":  [
+                     {
+                         "version":  "2.4.5",
+                         "notes":  "The View menu\u0027s Full Screen item now has the same name every time."
+                     },
                      {
                          "version":  "2.4.4",
                          "notes":  "Running out the deck now shows every card correctly on the card grid and the last cards called, without flashing."
@@ -29,7 +33,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "Running out the deck now shows every card correctly on the card grid and the last cards called, without flashing. (version 2.4.4)"
+                        "notes":  "The View menu\u0027s Full Screen item now has the same name every time. (version 2.4.5)"
                     },
                     {
                         "version":  "399",
