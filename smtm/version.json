@@ -1,6 +1,6 @@
 {
-    "version":  "391",
-    "url":  "https://github.com/jeckels/games/releases/download/smtm-v391/Show_Me_The_Money.zip",
-    "sha256":  "ff4276573cb1511e8d2235711dbcb4905beb58ede13ce45be40cd7fcd8aceb77",
-    "notes":  "Automatic updates from GitHub"
+    "version":  "393",
+    "url":  "https://github.com/jeckels/games/releases/download/smtm-v393/Show_Me_The_Money.zip",
+    "sha256":  "f6a1ef017988b31bacd5fa4ac2ab938ab034e7f47d2bc56a4cd353b516e898e8",
+    "notes":  "Only approved PCs run Show Me The Money: a new PC gets a 7-day trial, then ask for access at smtmhelp@gmail.com with the PC\u0027s code (shown on screen and in About, Ctrl+H). Works offline for up to 14 days after its last check. License files are no longer used."
 }
