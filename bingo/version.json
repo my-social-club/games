@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.19",
-    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.19/Bingo.exe",
-    "sha256":  "712c84f075c3c8a5afc595ef195989ba11ac0d0ca0d6966fbaf3aea456730c14",
-    "notes":  "Recent changes:\n1.0.19: The update prompt now has Update Now and Later buttons instead\n        of Yes and No.\n1.0.18: Bingo.exe now shows its version, company and description in\n        Windows file properties.\n1.0.17: Closing and reopening Bingo before the night\u0027s first ball now\n        keeps the same game and bonus ball, so the bonus ball can\u0027t be\n        re-drawn that way.\n1.0.16: Adds Stick Bingo: no pattern to cover, just keep drawing until\n        someone calls bingo (a winner is possible after 3 balls).",
+    "version":  "1.0.20",
+    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.20/Bingo.exe",
+    "sha256":  "b2378e9b9613508ecb285a381e7b705652dcbbd60ac36b55dfca0f2e4e2f8a06",
+    "notes":  "Recent changes:\n1.0.20: Bingo now only runs on approved PCs. A new PC gets a 7-day\n        trial; after that, email mfbbhelp@gmail.com with your hall\n        name and the code Bingo shows to get access.\n1.0.19: The update prompt now has Update Now and Later buttons instead\n        of Yes and No.\n1.0.18: Bingo.exe now shows its version, company and description in\n        Windows file properties.\n1.0.17: Closing and reopening Bingo before the night\u0027s first ball now\n        keeps the same game and bonus ball, so the bonus ball can\u0027t be\n        re-drawn that way.",
     "history":  [
+                    {
+                        "version":  "1.0.20",
+                        "notes":  "Bingo now only runs on approved PCs. A new PC gets a 7-day trial; after that, email mfbbhelp@gmail.com with your hall name and the code Bingo shows to get access."
+                    },
                     {
                         "version":  "1.0.19",
                         "notes":  "The update prompt now has Update Now and Later buttons instead of Yes and No."
