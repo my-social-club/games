@@ -1,3 +1,4 @@
 games-access 1
 # PCs approved to run the games (every game checks this list): one-way hashes of their codes. Kept by Approve.bat.
 5fbf065e807057254535b4de5f4abee8e50cb08848300b1c0254e9e661d352a9
+aae26f3e11208a536f79d2901dd3a57404faf9c92b210f18cfbf6813f4ae1dbc
