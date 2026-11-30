@@ -1,0 +1,3 @@
+bingo-access 1
+# Bingo PCs approved to run: one-way hashes of their codes. Kept by Approve.bat.
+748f5dedcbbd4bbb43c9af438ce64302ab5b8e55d753fe6f1ca427065a741d49
