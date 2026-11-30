@@ -1,9 +1,13 @@
 {
-    "version":  "395",
-    "url":  "https://github.com/jeckels/games/releases/download/smtm-v395/Show_Me_The_Money.exe",
-    "sha256":  "6bdd3460f3df009f6b79be0ef244a2ce430e000d2f82cea2e7446878bf2b0ca3",
+    "version":  "397",
+    "url":  "https://github.com/jeckels/games/releases/download/smtm-v397/Show_Me_The_Money.exe",
+    "sha256":  "4a82b9f0c701cf5b6769d44c1ee6a74dbc683aa74f09b40252baac75ed74bcc2",
     "notes":  "This version is a single program file, which this copy can\u0027t\ninstall itself. Answer No, then download\nShow_Me_The_Money.exe from github.com/jeckels/games/releases\n(the newest Show Me The Money release) and copy it over\nShow_Me_The_Money.exe in the game\u0027s folder.",
     "history":  [
+                    {
+                        "version":  "397",
+                        "notes":  "If the game won\u0027t start when you need it, an emergency code from us lets it run 7 more days (Enter Code)"
+                    },
                     {
                         "version":  "395",
                         "notes":  "Show Me The Money is now a single program file: the card images and the help (F1) are built in. The update message now lists every change since your version."
