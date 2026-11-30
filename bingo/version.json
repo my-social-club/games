@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.27",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.27/Bingo.exe",
-    "sha256":  "c33f15330ba65a5c1c47dad5283ed4357b671a453bee97f7a2cbdc9f31a6c237",
-    "notes":  "Recent changes:\n1.0.27: A runout is now the end of its game: looking back with\n        Previous Game shows the game as it was when Runout was\n        pressed. The Runout question is also easier to read.\n1.0.26: New Runout button (R): once a winner is possible, it draws the\n        rest of the balls one a second, with everything else locked.\n        Runout balls don\u0027t count toward hot balls or the bonus.\n1.0.25: The bonus ball stays hidden until the game\u0027s first ball is\n        drawn, so nobody can see it before the game starts.\n1.0.24: Help now explains how to install Bingo on a new computer.",
+    "version":  "1.0.28",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.28/Bingo.exe",
+    "sha256":  "b812b56106557c50d205d2a09d78e6a0b8c3722258c989c431b4407a8061136f",
+    "notes":  "Recent changes:\n1.0.28: During a runout the mouse pointer shows an hourglass, and goes\n        back to normal when the runout is over.\n1.0.27: A runout is now the end of its game: looking back with\n        Previous Game shows the game as it was when Runout was\n        pressed. The Runout question is also easier to read.\n1.0.26: New Runout button (R): once a winner is possible, it draws the\n        rest of the balls one a second, with everything else locked.\n        Runout balls don\u0027t count toward hot balls or the bonus.\n1.0.25: The bonus ball stays hidden until the game\u0027s first ball is\n        drawn, so nobody can see it before the game starts.",
     "history":  [
+                    {
+                        "version":  "1.0.28",
+                        "notes":  "During a runout the mouse pointer shows an hourglass, and goes back to normal when the runout is over."
+                    },
                     {
                         "version":  "1.0.27",
                         "notes":  "A runout is now the end of its game: looking back with Previous Game shows the game as it was when Runout was pressed. The Runout question is also easier to read."
