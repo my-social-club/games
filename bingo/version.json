@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.17",
-    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.17/Bingo.exe",
-    "sha256":  "bd656207be95934087a24a35d8262c27f591a77a9a25985b238984eba818186f",
-    "notes":  "Recent changes:\n1.0.17: Closing and reopening Bingo before the night\u0027s first ball now\n        keeps the same game and bonus ball, so the bonus ball can\u0027t be\n        re-drawn that way.\n1.0.16: Adds Stick Bingo: no pattern to cover, just keep drawing until\n        someone calls bingo (a winner is possible after 3 balls).\n1.0.15: Fixes the pattern list in Help, which showed its first row of\n        patterns as a table header.\n1.0.14: The recovery file is now encrypted and only holds balls\n        already called, so nobody can peek at upcoming balls or change\n        a game. A changed file is refused.",
+    "version":  "1.0.18",
+    "url":  "https://github.com/jeckels/games/releases/download/bingo-v1.0.18/Bingo.exe",
+    "sha256":  "f390fca45c33567b7953cef72b17f750a80453a6471cdd6a69d91dfd9908de8d",
+    "notes":  "Recent changes:\n1.0.18: Bingo.exe now shows its version, company and description in\n        Windows file properties.\n1.0.17: Closing and reopening Bingo before the night\u0027s first ball now\n        keeps the same game and bonus ball, so the bonus ball can\u0027t be\n        re-drawn that way.\n1.0.16: Adds Stick Bingo: no pattern to cover, just keep drawing until\n        someone calls bingo (a winner is possible after 3 balls).\n1.0.15: Fixes the pattern list in Help, which showed its first row of\n        patterns as a table header.",
     "history":  [
+                    {
+                        "version":  "1.0.18",
+                        "notes":  "Bingo.exe now shows its version, company and description in Windows file properties."
+                    },
                     {
                         "version":  "1.0.17",
                         "notes":  "Closing and reopening Bingo before the night\u0027s first ball now keeps the same game and bonus ball, so the bonus ball can\u0027t be re-drawn that way."
