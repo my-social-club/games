@@ -1,19 +1,23 @@
 {
-    "release":  "2.4.0",
-    "url":  "https://github.com/jeckels/games/releases/download/smtm-v2.4.0/Show_Me_The_Money.exe",
-    "sha256":  "477053ad5bfe2c878debc5b213037d2e298c35d32c66d755742bcb177f8c4ddf",
+    "release":  "2.4.1",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.1/Show_Me_The_Money.exe",
+    "sha256":  "d19d0f8734af764f1da92eee5adc58bbd2becd746ab903e5c74d426d0f27764b",
     "releases":  [
+                     {
+                         "version":  "2.4.1",
+                         "notes":  "Updates and downloads now come from github.com/my-social-club/games."
+                     },
                      {
                          "version":  "2.4.0",
                          "notes":  "Version numbers now match the other games: this is version 2.4.0."
                      }
                  ],
     "version":  "400",
-    "notes":  "This version is a single program file, which this copy can\u0027t\ninstall itself. Answer No, then download\nShow_Me_The_Money.exe from github.com/jeckels/games/releases\n(the newest Show Me The Money release) and copy it over\nShow_Me_The_Money.exe in the game\u0027s folder.",
+    "notes":  "This version is a single program file, which this copy can\u0027t\ninstall itself. Answer No, then download\nShow_Me_The_Money.exe from\ngithub.com/my-social-club/games/releases (the newest Show Me\nThe Money release) and copy it over Show_Me_The_Money.exe in\nthe game\u0027s folder.",
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "Version numbers now match the other games: this is version 2.4.0. (version 2.4.0)"
+                        "notes":  "Updates and downloads now come from github.com/my-social-club/games. (version 2.4.1)"
                     },
                     {
                         "version":  "399",
