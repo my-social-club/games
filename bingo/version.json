@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.25",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.25/Bingo.exe",
-    "sha256":  "6fe0f27606462173c3073ea839ac4b9522cc12c6a30ecaa6b7a48762b37bb822",
-    "notes":  "Recent changes:\n1.0.25: The bonus ball stays hidden until the game\u0027s first ball is\n        drawn, so nobody can see it before the game starts.\n1.0.24: Help now explains how to install Bingo on a new computer.\n1.0.23: Updates and downloads now come from\n        github.com/my-social-club/games.\n1.0.22: If Bingo won\u0027t start when you need it, an emergency code from\n        us lets it run 7 more days (Enter Code)",
+    "version":  "1.0.26",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.26/Bingo.exe",
+    "sha256":  "875c9fafc906d188851258cf12279ba10b8ab1ea98d2ccfc6414cd70845f372a",
+    "notes":  "Recent changes:\n1.0.26: New Runout button (R): once a winner is possible, it draws the\n        rest of the balls one a second, with everything else locked.\n        Runout balls don\u0027t count toward hot balls or the bonus.\n1.0.25: The bonus ball stays hidden until the game\u0027s first ball is\n        drawn, so nobody can see it before the game starts.\n1.0.24: Help now explains how to install Bingo on a new computer.\n1.0.23: Updates and downloads now come from\n        github.com/my-social-club/games.",
     "history":  [
+                    {
+                        "version":  "1.0.26",
+                        "notes":  "New Runout button (R): once a winner is possible, it draws the rest of the balls one a second, with everything else locked. Runout balls don\u0027t count toward hot balls or the bonus."
+                    },
                     {
                         "version":  "1.0.25",
                         "notes":  "The bonus ball stays hidden until the game\u0027s first ball is drawn, so nobody can see it before the game starts."
