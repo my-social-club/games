@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.37",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.37/Bingo.exe",
-    "sha256":  "a5534d5167ae71da887adba275fbf544bd18109fb58154b0505787d6a0cfd1eb",
-    "notes":  "Recent changes:\n1.0.37: Bingo now says when the screen is too small: it needs 1920 x\n        1080 (1080p) at 100% or 125% scaling. The Help says so too.\n1.0.36: Hall view on a second screen (Extend), with the site name and\n        game along the bottom. New Options: next ball preview for the\n        caller, display mode (Ctrl+D switches), site name. The bonus\n        ball can be any of the 75 balls. Next Game, Back and Forward\n        buttons. Screens fit at any display scaling.\n1.0.35: The bonus ball now pulses in its place when it is drawn, and\n        the balls drop off the board more slowly at the start of a\n        game.\n1.0.34: Approved PCs are now shared with Show Me The Money: a PC\n        approved for one game runs both.",
+    "version":  "1.0.38",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.38/Bingo.exe",
+    "sha256":  "30a9e898b62dc9dc34b240173c960e558938648c7095561e193eeddb62f81557",
+    "notes":  "Recent changes:\n1.0.38: Asks before closing once any balls have been drawn\n1.0.37: Bingo now says when the screen is too small: it needs 1920 x\n        1080 (1080p) at 100% or 125% scaling. The Help says so too.\n1.0.36: Hall view on a second screen (Extend), with the site name and\n        game along the bottom. New Options: next ball preview for the\n        caller, display mode (Ctrl+D switches), site name. The bonus\n        ball can be any of the 75 balls. Next Game, Back and Forward\n        buttons. Screens fit at any display scaling.\n1.0.35: The bonus ball now pulses in its place when it is drawn, and\n        the balls drop off the board more slowly at the start of a\n        game.",
     "history":  [
+                    {
+                        "version":  "1.0.38",
+                        "notes":  "Asks before closing once any balls have been drawn"
+                    },
                     {
                         "version":  "1.0.37",
                         "notes":  "Bingo now says when the screen is too small: it needs 1920 x 1080 (1080p) at 100% or 125% scaling. The Help says so too."
