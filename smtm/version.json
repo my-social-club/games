@@ -1,8 +1,12 @@
 {
-    "release":  "2.4.7",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.7/Show_Me_The_Money.exe",
-    "sha256":  "123cd9e3951dd2293e7758602e135b7b5f54b5f23ae65cc9a5de83824055eaac",
+    "release":  "2.4.8",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.8/Show_Me_The_Money.exe",
+    "sha256":  "2c2c6052974bbafdbe728f29ea776100db2ffadd485fa827ee1d59f3a7a5f615",
     "releases":  [
+                     {
+                         "version":  "2.4.8",
+                         "notes":  "The players\u0027 display follows the screens: plugging the TV in or out, or Win+P, mid-game moves or hides it. Button icons are the right size at any display scaling."
+                     },
                      {
                          "version":  "2.4.7",
                          "notes":  "Messages, the emergency code box, Help and hints now fit their text at any Windows display scaling."
@@ -41,7 +45,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "Messages, the emergency code box, Help and hints now fit their text at any Windows display scaling. (version 2.4.7)"
+                        "notes":  "The players\u0027 display follows the screens: plugging the TV in or out, or Win+P, mid-game moves or hides it. Button icons are the right size at any display scaling. (version 2.4.8)"
                     },
                     {
                         "version":  "399",
