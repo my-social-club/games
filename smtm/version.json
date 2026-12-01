@@ -1,8 +1,12 @@
 {
-    "release":  "2.4.6",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.6/Show_Me_The_Money.exe",
-    "sha256":  "f12f93efe1016f190d9b5eb5d744e63fa7a9aad7b92a355092f516dce3c7dd29",
+    "release":  "2.4.7",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.7/Show_Me_The_Money.exe",
+    "sha256":  "123cd9e3951dd2293e7758602e135b7b5f54b5f23ae65cc9a5de83824055eaac",
     "releases":  [
+                     {
+                         "version":  "2.4.7",
+                         "notes":  "Messages, the emergency code box, Help and hints now fit their text at any Windows display scaling."
+                     },
                      {
                          "version":  "2.4.6",
                          "notes":  "Approved PCs are now shared with Bingo: a PC approved for one game runs both."
@@ -37,7 +41,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "Approved PCs are now shared with Bingo: a PC approved for one game runs both. (version 2.4.6)"
+                        "notes":  "Messages, the emergency code box, Help and hints now fit their text at any Windows display scaling. (version 2.4.7)"
                     },
                     {
                         "version":  "399",
