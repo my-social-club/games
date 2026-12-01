@@ -1,8 +1,12 @@
 {
-    "release":  "2.4.8",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.8/Show_Me_The_Money.exe",
-    "sha256":  "2c2c6052974bbafdbe728f29ea776100db2ffadd485fa827ee1d59f3a7a5f615",
+    "release":  "2.4.9",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.9/Show_Me_The_Money.exe",
+    "sha256":  "de7e082133d3485ab0461793d844896e7aaa89c0ddb2bcf01b919b95e1d6b7d8",
     "releases":  [
+                     {
+                         "version":  "2.4.9",
+                         "notes":  "The game now says when the screen is too small: it needs 1920 x 1080 (1080p) at 100% or 125% scaling, the same as Bingo. The Readme says so too."
+                     },
                      {
                          "version":  "2.4.8",
                          "notes":  "The players\u0027 display follows the screens: plugging the TV in or out, or Win+P, mid-game moves or hides it. Button icons are the right size at any display scaling."
@@ -45,7 +49,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "The players\u0027 display follows the screens: plugging the TV in or out, or Win+P, mid-game moves or hides it. Button icons are the right size at any display scaling. (version 2.4.8)"
+                        "notes":  "The game now says when the screen is too small: it needs 1920 x 1080 (1080p) at 100% or 125% scaling, the same as Bingo. The Readme says so too. (version 2.4.9)"
                     },
                     {
                         "version":  "399",
