@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.35",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.35/Bingo.exe",
-    "sha256":  "425bbab2cb5003f1e207eb2d137034e898a7c3e35dea32c2f13d3b47622570d2",
-    "notes":  "Recent changes:\n1.0.35: The bonus ball now pulses in its place when it is drawn, and\n        the balls drop off the board more slowly at the start of a\n        game.\n1.0.34: Approved PCs are now shared with Show Me The Money: a PC\n        approved for one game runs both.\n1.0.33: Session games are fully scripted: Pattern only changes games\n        not in a session. New Double Bingo pattern. A bonus game\u0027s\n        first draw now reveals the bonus ball and flies it to its\n        place before the first ball.\n1.0.32: Once the night\u0027s first ball is drawn, tonight\u0027s session is\n        locked: it can\u0027t be changed or switched until the program\n        starts fresh. Use Copy to make a changed version for another\n        night.",
+    "version":  "1.0.36",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.36/Bingo.exe",
+    "sha256":  "cf0b4196e0d1cd523b69d36f6757ab53f18e814f24ecb216ba4abb4d8e46eb60",
+    "notes":  "Recent changes:\n1.0.36: Hall view on a second screen (Extend), with the site name and\n        game along the bottom. New Options: next ball preview for the\n        caller, display mode (Ctrl+D switches), site name. The bonus\n        ball can be any of the 75 balls. Next Game, Back and Forward\n        buttons. Screens fit at any display scaling.\n1.0.35: The bonus ball now pulses in its place when it is drawn, and\n        the balls drop off the board more slowly at the start of a\n        game.\n1.0.34: Approved PCs are now shared with Show Me The Money: a PC\n        approved for one game runs both.\n1.0.33: Session games are fully scripted: Pattern only changes games\n        not in a session. New Double Bingo pattern. A bonus game\u0027s\n        first draw now reveals the bonus ball and flies it to its\n        place before the first ball.",
     "history":  [
+                    {
+                        "version":  "1.0.36",
+                        "notes":  "Hall view on a second screen (Extend), with the site name and game along the bottom. New Options: next ball preview for the caller, display mode (Ctrl+D switches), site name. The bonus ball can be any of the 75 balls. Next Game, Back and Forward buttons. Screens fit at any display scaling."
+                    },
                     {
                         "version":  "1.0.35",
                         "notes":  "The bonus ball now pulses in its place when it is drawn, and the balls drop off the board more slowly at the start of a game."
