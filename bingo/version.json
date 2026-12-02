@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.42",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.42/Bingo.exe",
-    "sha256":  "f14f4479584db95ea4dd1be2dc9f155bac842f1708e3e2e8f5b71422e85d65c1",
-    "notes":  "Recent changes:\n1.0.42: With a laptop and a monitor, the caller\u0027s screen now stays on\n        the laptop and the hall view goes on the monitor when the lid\n        is opened.\n1.0.41: Bigger board: each ball drawn shows big, then drops into its\n        place. Hot balls and the next ball sit under the board; click\n        the next ball to draw it. Bigger bonus ball box.\n1.0.40: Smoother animation on older PCs and hall TVs; the ball just\n        drawn flashes on the board until the next ball; bonus games\n        show a BONUS BALL placeholder before the reveal\n1.0.39: A long list of updates now scrolls in the update question, so\n        the Update Now and Later buttons always stay on screen.",
+    "version":  "1.0.43",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.43/Bingo.exe",
+    "sha256":  "e1ca179ac31488c0585f56f4e3cd30d7de3c0376e7b298f6095b2a1a52cddabe",
+    "notes":  "Recent changes:\n1.0.43: New PCs can now be let in without asking for access first.\n1.0.42: With a laptop and a monitor, the caller\u0027s screen now stays on\n        the laptop and the hall view goes on the monitor when the lid\n        is opened.\n1.0.41: Bigger board: each ball drawn shows big, then drops into its\n        place. Hot balls and the next ball sit under the board; click\n        the next ball to draw it. Bigger bonus ball box.\n1.0.40: Smoother animation on older PCs and hall TVs; the ball just\n        drawn flashes on the board until the next ball; bonus games\n        show a BONUS BALL placeholder before the reveal",
     "history":  [
+                    {
+                        "version":  "1.0.43",
+                        "notes":  "New PCs can now be let in without asking for access first."
+                    },
                     {
                         "version":  "1.0.42",
                         "notes":  "With a laptop and a monitor, the caller\u0027s screen now stays on the laptop and the hall view goes on the monitor when the lid is opened."
