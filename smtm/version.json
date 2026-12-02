@@ -6,42 +6,6 @@
                      {
                          "version":  "2.4.9",
                          "notes":  "The game now says when the screen is too small: it needs 1920 x 1080 (1080p) at 100% or 125% scaling, the same as Bingo. The Readme says so too."
-                     },
-                     {
-                         "version":  "2.4.8",
-                         "notes":  "The players\u0027 display follows the screens: plugging the TV in or out, or Win+P, mid-game moves or hides it. Button icons are the right size at any display scaling."
-                     },
-                     {
-                         "version":  "2.4.7",
-                         "notes":  "Messages, the emergency code box, Help and hints now fit their text at any Windows display scaling."
-                     },
-                     {
-                         "version":  "2.4.6",
-                         "notes":  "Approved PCs are now shared with Bingo: a PC approved for one game runs both."
-                     },
-                     {
-                         "version":  "2.4.5",
-                         "notes":  "The View menu\u0027s Full Screen item now has the same name every time."
-                     },
-                     {
-                         "version":  "2.4.4",
-                         "notes":  "Running out the deck now shows every card correctly on the card grid and the last cards called, without flashing."
-                     },
-                     {
-                         "version":  "2.4.3",
-                         "notes":  "The Extend Display button now switches between extend and duplicate: duplicate hides the players\u0027 display, extend shows it on the second monitor."
-                     },
-                     {
-                         "version":  "2.4.2",
-                         "notes":  "The help now explains recovery after a power cut, and running the game from a USB stick."
-                     },
-                     {
-                         "version":  "2.4.1",
-                         "notes":  "Updates and downloads now come from github.com/my-social-club/games."
-                     },
-                     {
-                         "version":  "2.4.0",
-                         "notes":  "Version numbers now match the other games: this is version 2.4.0."
                      }
                  ],
     "version":  "400",
@@ -50,26 +14,6 @@
                     {
                         "version":  "400",
                         "notes":  "The game now says when the screen is too small: it needs 1920 x 1080 (1080p) at 100% or 125% scaling, the same as Bingo. The Readme says so too. (version 2.4.9)"
-                    },
-                    {
-                        "version":  "399",
-                        "notes":  "The update question\u0027s buttons now say Update Now and Later."
-                    },
-                    {
-                        "version":  "397",
-                        "notes":  "If the game won\u0027t start when you need it, an emergency code from us lets it run 7 more days (Enter Code)"
-                    },
-                    {
-                        "version":  "395",
-                        "notes":  "Show Me The Money is now a single program file: the card images and the help (F1) are built in. The update message now lists every change since your version."
-                    },
-                    {
-                        "version":  "393",
-                        "notes":  "Only approved PCs run Show Me The Money: a new PC gets a 7-day trial, then ask for access at smtmhelp@gmail.com with the PC\u0027s code (shown on screen and in About, Ctrl+H). Works offline for up to 14 days after its last check. License files are no longer used."
-                    },
-                    {
-                        "version":  "391",
-                        "notes":  "Automatic updates from GitHub"
                     }
                 ]
 }
