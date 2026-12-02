@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.44",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.44/Bingo.exe",
-    "sha256":  "b6e764365b0072582d779427ec16588568e365e747dfec066b264fdf674a1d44",
-    "notes":  "Recent changes:\n1.0.44: Card library: check a claimed card on both screens (C), make\n        and print cards (L). The winner banner counts library cards\n        with bingo. Exit is now at the far right.\n1.0.43: New PCs can now be let in without asking for access first.\n1.0.42: With a laptop and a monitor, the caller\u0027s screen now stays on\n        the laptop and the hall view goes on the monitor when the lid\n        is opened.\n1.0.41: Bigger board: each ball drawn shows big, then drops into its\n        place. Hot balls and the next ball sit under the board; click\n        the next ball to draw it. Bigger bonus ball box.",
+    "version":  "1.0.45",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.45/Bingo.exe",
+    "sha256":  "5bd614caaee7d09c99a4e637424b776872e9be6f9197dd1e656f11db275a1e44",
+    "notes":  "Recent changes:\n1.0.45: Print Cards: Save PDF makes a PDF of the cards to look over\n        before printing, or to keep for later.\n1.0.44: Card library: check a claimed card on both screens (C), make\n        and print cards (L). The winner banner counts library cards\n        with bingo. Exit is now at the far right.\n1.0.43: New PCs can now be let in without asking for access first.\n1.0.42: With a laptop and a monitor, the caller\u0027s screen now stays on\n        the laptop and the hall view goes on the monitor when the lid\n        is opened.",
     "history":  [
+                    {
+                        "version":  "1.0.45",
+                        "notes":  "Print Cards: Save PDF makes a PDF of the cards to look over before printing, or to keep for later."
+                    },
                     {
                         "version":  "1.0.44",
                         "notes":  "Card library: check a claimed card on both screens (C), make and print cards (L). The winner banner counts library cards with bingo. Exit is now at the far right."
