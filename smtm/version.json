@@ -1,8 +1,12 @@
 {
-    "release":  "2.4.11",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.11/Show_Me_The_Money.exe",
-    "sha256":  "33186a1c31444227d29dc1e3ed5b82d9342e0e901b5734aac990dbb45f56bc65",
+    "release":  "2.4.12",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.12/Show_Me_The_Money.exe",
+    "sha256":  "cd20e14b6521d5f7de01d99b1253dbae07ba845a92153960a7ab096ded491ad9",
     "releases":  [
+                     {
+                         "version":  "2.4.12",
+                         "notes":  "New PCs can now be let in without asking for access first."
+                     },
                      {
                          "version":  "2.4.11",
                          "notes":  "Faster, smoother screens: the cards draw much faster on both screens, switching between Duplicate and Extend is quicker and no longer flashes, check boxes and drop-down arrows are the right size at any display scaling, and opening the laptop\u0027s lid with the game on the TV no longer shows blank areas."
@@ -17,7 +21,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "Faster, smoother screens: the cards draw much faster on both screens, switching between Duplicate and Extend is quicker and no longer flashes, check boxes and drop-down arrows are the right size at any display scaling, and opening the laptop\u0027s lid with the game on the TV no longer shows blank areas. (version 2.4.11)"
+                        "notes":  "New PCs can now be let in without asking for access first. (version 2.4.12)"
                     }
                 ]
 }
