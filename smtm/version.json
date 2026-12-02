@@ -1,11 +1,11 @@
 {
-    "release":  "2.4.9",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.9/Show_Me_The_Money.exe",
-    "sha256":  "de7e082133d3485ab0461793d844896e7aaa89c0ddb2bcf01b919b95e1d6b7d8",
+    "release":  "2.4.10",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.10/Show_Me_The_Money.exe",
+    "sha256":  "1a1dd1efa36e4e4d940091a2788aba1d088b05d07e7a2dd60a98f3efab1d6e2a",
     "releases":  [
                      {
-                         "version":  "2.4.9",
-                         "notes":  "The game now says when the screen is too small: it needs 1920 x 1080 (1080p) at 100% or 125% scaling, the same as Bingo. The Readme says so too."
+                         "version":  "2.4.10",
+                         "notes":  "The update message now scrolls, so its Update Now and Later buttons always stay on the screen."
                      }
                  ],
     "version":  "400",
@@ -13,7 +13,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "The game now says when the screen is too small: it needs 1920 x 1080 (1080p) at 100% or 125% scaling, the same as Bingo. The Readme says so too. (version 2.4.9)"
+                        "notes":  "The update message now scrolls, so its Update Now and Later buttons always stay on the screen. (version 2.4.10)"
                     }
                 ]
 }
