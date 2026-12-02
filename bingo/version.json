@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.46",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.46/Bingo.exe",
-    "sha256":  "61d73f1090f6e30c13c86ad9237821f9cbf0238185b8ff0f5a1abe684b05f5e9",
-    "notes":  "Recent changes:\n1.0.46: Print Cards: put your own picture and/or text on the back of\n        each card (print double-sided). Phone photos come out the\n        right way up. A preview turns the card over to show both\n        sides.\n1.0.45: Print Cards: Save PDF makes a PDF of the cards to look over\n        before printing, or to keep for later.\n1.0.44: Card library: check a claimed card on both screens (C), make\n        and print cards (L). The winner banner counts library cards\n        with bingo. Exit is now at the far right.\n1.0.43: New PCs can now be let in without asking for access first.",
+    "version":  "1.0.47",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.47/Bingo.exe",
+    "sha256":  "2c40626311de91bb44f44cae6d8d2f110831be80509944773a48f052280a050b",
+    "notes":  "Recent changes:\n1.0.47: Card backs: the card number is no longer printed on the back,\n        so your picture and text get the whole back of the card.\n1.0.46: Print Cards: put your own picture and/or text on the back of\n        each card (print double-sided). Phone photos come out the\n        right way up. A preview turns the card over to show both\n        sides.\n1.0.45: Print Cards: Save PDF makes a PDF of the cards to look over\n        before printing, or to keep for later.\n1.0.44: Card library: check a claimed card on both screens (C), make\n        and print cards (L). The winner banner counts library cards\n        with bingo. Exit is now at the far right.",
     "history":  [
+                    {
+                        "version":  "1.0.47",
+                        "notes":  "Card backs: the card number is no longer printed on the back, so your picture and text get the whole back of the card."
+                    },
                     {
                         "version":  "1.0.46",
                         "notes":  "Print Cards: put your own picture and/or text on the back of each card (print double-sided). Phone photos come out the right way up. A preview turns the card over to show both sides."
