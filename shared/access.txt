@@ -1,6 +1,5 @@
 games-access 1
 # PCs approved to run the games (every game checks this list): one-way hashes of their codes. Kept by Approve.bat.
-# A line of just * means all PCs are allowed (no approval needed). Remove the * to need approval again.
 # A line of just * means every PC is allowed: no one needs to ask for access. Remove the * to approve PCs one by one.
 5fbf065e807057254535b4de5f4abee8e50cb08848300b1c0254e9e661d352a9
 aae26f3e11208a536f79d2901dd3a57404faf9c92b210f18cfbf6813f4ae1dbc
