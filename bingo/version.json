@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.39",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.39/Bingo.exe",
-    "sha256":  "b392273b0a8d4890838733e68942315ab36e2365f7198fe1b1258be907c19fba",
-    "notes":  "Recent changes:\n1.0.39: A long list of updates now scrolls in the update question, so\n        the Update Now and Later buttons always stay on screen.\n1.0.38: Asks before closing once any balls have been drawn",
+    "version":  "1.0.40",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.40/Bingo.exe",
+    "sha256":  "d14c059c9b749c7f4a8deef1b5c5b26b42c72051f21752ebc7432379c872d5ea",
+    "notes":  "Recent changes:\n1.0.40: Smoother animation on older PCs and hall TVs; the ball just\n        drawn flashes on the board until the next ball; bonus games\n        show a BONUS BALL placeholder before the reveal\n1.0.39: A long list of updates now scrolls in the update question, so\n        the Update Now and Later buttons always stay on screen.\n1.0.38: Asks before closing once any balls have been drawn",
     "history":  [
+                    {
+                        "version":  "1.0.40",
+                        "notes":  "Smoother animation on older PCs and hall TVs; the ball just drawn flashes on the board until the next ball; bonus games show a BONUS BALL placeholder before the reveal"
+                    },
                     {
                         "version":  "1.0.39",
                         "notes":  "A long list of updates now scrolls in the update question, so the Update Now and Later buttons always stay on screen."
