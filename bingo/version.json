@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.45",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.45/Bingo.exe",
-    "sha256":  "5bd614caaee7d09c99a4e637424b776872e9be6f9197dd1e656f11db275a1e44",
-    "notes":  "Recent changes:\n1.0.45: Print Cards: Save PDF makes a PDF of the cards to look over\n        before printing, or to keep for later.\n1.0.44: Card library: check a claimed card on both screens (C), make\n        and print cards (L). The winner banner counts library cards\n        with bingo. Exit is now at the far right.\n1.0.43: New PCs can now be let in without asking for access first.\n1.0.42: With a laptop and a monitor, the caller\u0027s screen now stays on\n        the laptop and the hall view goes on the monitor when the lid\n        is opened.",
+    "version":  "1.0.46",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.46/Bingo.exe",
+    "sha256":  "61d73f1090f6e30c13c86ad9237821f9cbf0238185b8ff0f5a1abe684b05f5e9",
+    "notes":  "Recent changes:\n1.0.46: Print Cards: put your own picture and/or text on the back of\n        each card (print double-sided). Phone photos come out the\n        right way up. A preview turns the card over to show both\n        sides.\n1.0.45: Print Cards: Save PDF makes a PDF of the cards to look over\n        before printing, or to keep for later.\n1.0.44: Card library: check a claimed card on both screens (C), make\n        and print cards (L). The winner banner counts library cards\n        with bingo. Exit is now at the far right.\n1.0.43: New PCs can now be let in without asking for access first.",
     "history":  [
+                    {
+                        "version":  "1.0.46",
+                        "notes":  "Print Cards: put your own picture and/or text on the back of each card (print double-sided). Phone photos come out the right way up. A preview turns the card over to show both sides."
+                    },
                     {
                         "version":  "1.0.45",
                         "notes":  "Print Cards: Save PDF makes a PDF of the cards to look over before printing, or to keep for later."
