@@ -1,8 +1,12 @@
 {
-    "release":  "2.4.12",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.12/Show_Me_The_Money.exe",
-    "sha256":  "cd20e14b6521d5f7de01d99b1253dbae07ba845a92153960a7ab096ded491ad9",
+    "release":  "2.4.13",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.13/Show_Me_The_Money.exe",
+    "sha256":  "96d3e29b7cc199a5b1190234d8cde0e6897b665164fb9fe129ab37c64eb77938",
     "releases":  [
+                     {
+                         "version":  "2.4.13",
+                         "notes":  "Works on smaller laptop screens: the screen warning now only shows below 1366x768 at 100% scaling (or 1080p above 150%), the same as Bingo."
+                     },
                      {
                          "version":  "2.4.12",
                          "notes":  "New PCs can now be let in without asking for access first."
@@ -21,7 +25,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "New PCs can now be let in without asking for access first. (version 2.4.12)"
+                        "notes":  "Works on smaller laptop screens: the screen warning now only shows below 1366x768 at 100% scaling (or 1080p above 150%), the same as Bingo. (version 2.4.13)"
                     }
                 ]
 }
