@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.47",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.47/Bingo.exe",
-    "sha256":  "2c40626311de91bb44f44cae6d8d2f110831be80509944773a48f052280a050b",
-    "notes":  "Recent changes:\n1.0.47: Card backs: the card number is no longer printed on the back,\n        so your picture and text get the whole back of the card.\n1.0.46: Print Cards: put your own picture and/or text on the back of\n        each card (print double-sided). Phone photos come out the\n        right way up. A preview turns the card over to show both\n        sides.\n1.0.45: Print Cards: Save PDF makes a PDF of the cards to look over\n        before printing, or to keep for later.\n1.0.44: Card library: check a claimed card on both screens (C), make\n        and print cards (L). The winner banner counts library cards\n        with bingo. Exit is now at the far right.",
+    "version":  "1.0.48",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.48/Bingo.exe",
+    "sha256":  "f700486f1a569404a04fa7ded47ae5173b03e01c46643864b9aedd743406f98f",
+    "notes":  "Recent changes:\n1.0.48: Check Card: a big number pad for the card number, so it can be\n        checked with just the mouse. Double-click a winning card in\n        the list to show it. The Card Library button is gone from\n        Check Card (use Card Library on the main screen).\n1.0.47: Card backs: the card number is no longer printed on the back,\n        so your picture and text get the whole back of the card.\n1.0.46: Print Cards: put your own picture and/or text on the back of\n        each card (print double-sided). Phone photos come out the\n        right way up. A preview turns the card over to show both\n        sides.\n1.0.45: Print Cards: Save PDF makes a PDF of the cards to look over\n        before printing, or to keep for later.",
     "history":  [
+                    {
+                        "version":  "1.0.48",
+                        "notes":  "Check Card: a big number pad for the card number, so it can be checked with just the mouse. Double-click a winning card in the list to show it. The Card Library button is gone from Check Card (use Card Library on the main screen)."
+                    },
                     {
                         "version":  "1.0.47",
                         "notes":  "Card backs: the card number is no longer printed on the back, so your picture and text get the whole back of the card."
