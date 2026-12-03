@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.48",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.48/Bingo.exe",
-    "sha256":  "f700486f1a569404a04fa7ded47ae5173b03e01c46643864b9aedd743406f98f",
-    "notes":  "Recent changes:\n1.0.48: Check Card: a big number pad for the card number, so it can be\n        checked with just the mouse. Double-click a winning card in\n        the list to show it. The Card Library button is gone from\n        Check Card (use Card Library on the main screen).\n1.0.47: Card backs: the card number is no longer printed on the back,\n        so your picture and text get the whole back of the card.\n1.0.46: Print Cards: put your own picture and/or text on the back of\n        each card (print double-sided). Phone photos come out the\n        right way up. A preview turns the card over to show both\n        sides.\n1.0.45: Print Cards: Save PDF makes a PDF of the cards to look over\n        before printing, or to keep for later.",
+    "version":  "1.0.49",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.49/Bingo.exe",
+    "sha256":  "a3d4090d3cb29570d8dc1948f1a52d23d1d3ba53e58ef677dd4fab40931d48e4",
+    "notes":  "Recent changes:\n1.0.49: Hall view: the banner along the bottom shows the last 5 balls\n        called, newest first, so players who miss a call can see it. A\n        site name too long for the banner scrolls along instead of\n        being cut off.\n1.0.48: Check Card: a big number pad for the card number, so it can be\n        checked with just the mouse. Double-click a winning card in\n        the list to show it. The Card Library button is gone from\n        Check Card (use Card Library on the main screen).\n1.0.47: Card backs: the card number is no longer printed on the back,\n        so your picture and text get the whole back of the card.\n1.0.46: Print Cards: put your own picture and/or text on the back of\n        each card (print double-sided). Phone photos come out the\n        right way up. A preview turns the card over to show both\n        sides.",
     "history":  [
+                    {
+                        "version":  "1.0.49",
+                        "notes":  "Hall view: the banner along the bottom shows the last 5 balls called, newest first, so players who miss a call can see it. A site name too long for the banner scrolls along instead of being cut off."
+                    },
                     {
                         "version":  "1.0.48",
                         "notes":  "Check Card: a big number pad for the card number, so it can be checked with just the mouse. Double-click a winning card in the list to show it. The Card Library button is gone from Check Card (use Card Library on the main screen)."
