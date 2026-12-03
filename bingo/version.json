@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.54",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.54/Bingo.exe",
-    "sha256":  "1162adf923432c30ea0464a631bafd8ad4826bfbf74ed5daa787126f259e165a",
-    "notes":  "Recent changes:\n1.0.54: On a screen smaller than Bingo needs, the warning now shows\n        each time Bingo starts, not just once.\n1.0.53: Card Library is grayed out once the night\u0027s first ball is\n        drawn: set up cards before or after the night.\n1.0.52: New option: Uses card library (on unless turned off). Off\n        hides Check Card and Card Library. On, with no cards in the\n        library, the Card Library opens at the start of the night.\n1.0.51: Help shows this PC\u0027s code, in the guide and in its title bar",
+    "version":  "1.0.55",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.55/Bingo.exe",
+    "sha256":  "9187ffcf3e58c61a0907f20f80fddee1cf85608f8c35c6cbfa54e0b7d213a61e",
+    "notes":  "Recent changes:\n1.0.55: Works on smaller laptop screens (1366x768, or 1080p at 150%):\n        Bingo\u0027s windows shrink to fit\n1.0.54: On a screen smaller than Bingo needs, the warning now shows\n        each time Bingo starts, not just once.\n1.0.53: Card Library is grayed out once the night\u0027s first ball is\n        drawn: set up cards before or after the night.\n1.0.52: New option: Uses card library (on unless turned off). Off\n        hides Check Card and Card Library. On, with no cards in the\n        library, the Card Library opens at the start of the night.",
     "history":  [
+                    {
+                        "version":  "1.0.55",
+                        "notes":  "Works on smaller laptop screens (1366x768, or 1080p at 150%): Bingo\u0027s windows shrink to fit"
+                    },
                     {
                         "version":  "1.0.54",
                         "notes":  "On a screen smaller than Bingo needs, the warning now shows each time Bingo starts, not just once."
