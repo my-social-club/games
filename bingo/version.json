@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.50",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.50/Bingo.exe",
-    "sha256":  "082c4f1fb1af7c4c2ae575c82988cf1e91fe5f81ebd96f378b95935a3988ed4f",
-    "notes":  "Recent changes:\n1.0.50: Check Card and Runout are now big buttons next to Draw Ball,\n        and the button bar is reordered\n1.0.49: Hall view: the banner along the bottom shows the last 5 balls\n        called, newest first, so players who miss a call can see it. A\n        site name too long for the banner scrolls along instead of\n        being cut off.\n1.0.48: Check Card: a big number pad for the card number, so it can be\n        checked with just the mouse. Double-click a winning card in\n        the list to show it. The Card Library button is gone from\n        Check Card (use Card Library on the main screen).\n1.0.47: Card backs: the card number is no longer printed on the back,\n        so your picture and text get the whole back of the card.",
+    "version":  "1.0.51",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.51/Bingo.exe",
+    "sha256":  "b45e65160d560abc5313825e15dc2cb2ccd95650b2b615e8da1872bb670179de",
+    "notes":  "Recent changes:\n1.0.51: Help shows this PC\u0027s code, in the guide and in its title bar\n1.0.50: Check Card and Runout are now big buttons next to Draw Ball,\n        and the button bar is reordered\n1.0.49: Hall view: the banner along the bottom shows the last 5 balls\n        called, newest first, so players who miss a call can see it. A\n        site name too long for the banner scrolls along instead of\n        being cut off.\n1.0.48: Check Card: a big number pad for the card number, so it can be\n        checked with just the mouse. Double-click a winning card in\n        the list to show it. The Card Library button is gone from\n        Check Card (use Card Library on the main screen).",
     "history":  [
+                    {
+                        "version":  "1.0.51",
+                        "notes":  "Help shows this PC\u0027s code, in the guide and in its title bar"
+                    },
                     {
                         "version":  "1.0.50",
                         "notes":  "Check Card and Runout are now big buttons next to Draw Ball, and the button bar is reordered"
