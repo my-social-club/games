@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.52",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.52/Bingo.exe",
-    "sha256":  "d072b09966282547db6f36994850fa1bfed874091755b0d774516f8c3b87b2fc",
-    "notes":  "Recent changes:\n1.0.52: New option: Uses card library (on unless turned off). Off\n        hides Check Card and Card Library. On, with no cards in the\n        library, the Card Library opens at the start of the night.\n1.0.51: Help shows this PC\u0027s code, in the guide and in its title bar\n1.0.50: Check Card and Runout are now big buttons next to Draw Ball,\n        and the button bar is reordered\n1.0.49: Hall view: the banner along the bottom shows the last 5 balls\n        called, newest first, so players who miss a call can see it. A\n        site name too long for the banner scrolls along instead of\n        being cut off.",
+    "version":  "1.0.53",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.53/Bingo.exe",
+    "sha256":  "119ec33ded3cbedb5228b577e27ffb32229b096840611df86b0e384e68b03cd1",
+    "notes":  "Recent changes:\n1.0.53: Card Library is grayed out once the night\u0027s first ball is\n        drawn: set up cards before or after the night.\n1.0.52: New option: Uses card library (on unless turned off). Off\n        hides Check Card and Card Library. On, with no cards in the\n        library, the Card Library opens at the start of the night.\n1.0.51: Help shows this PC\u0027s code, in the guide and in its title bar\n1.0.50: Check Card and Runout are now big buttons next to Draw Ball,\n        and the button bar is reordered",
     "history":  [
+                    {
+                        "version":  "1.0.53",
+                        "notes":  "Card Library is grayed out once the night\u0027s first ball is drawn: set up cards before or after the night."
+                    },
                     {
                         "version":  "1.0.52",
                         "notes":  "New option: Uses card library (on unless turned off). Off hides Check Card and Card Library. On, with no cards in the library, the Card Library opens at the start of the night."
