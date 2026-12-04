@@ -13,7 +13,7 @@
                      },
                      {
                          "version":  "2.4.13",
-                         "notes":  "Works on smaller laptop screens: the screen warning now only shows below 1366x768 at 100% scaling (or 1080p above 150%), the same as Bingo."
+                         "notes":  "Works on smaller laptop screens: the screen warning now only shows below 1366x768 at 100% scaling (or 1080p above 150%)."
                      },
                      {
                          "version":  "2.4.12",
