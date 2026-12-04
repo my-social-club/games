@@ -1,8 +1,12 @@
 {
-    "release":  "2.4.14",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.14/Show_Me_The_Money.exe",
-    "sha256":  "8e476f357d074b80ebb24032189e73f764ec47fe3e5f36a42a3e6d2ac64ca0f5",
+    "release":  "2.4.15",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.15/Show_Me_The_Money.exe",
+    "sha256":  "2cec2cb88ffdc957414edb9697eadd42b4a3c1897317fb4e569db87172ce3611",
     "releases":  [
+                     {
+                         "version":  "2.4.15",
+                         "notes":  "Game Help (F1) has a new, easier guide: what\u0027s on the screen, every button and key, every option, and each feature explained."
+                     },
                      {
                          "version":  "2.4.14",
                          "notes":  "If Show Me The Money can\u0027t go online to check this PC, its trial message now says so. Fixes a new PC sometimes starting on an emergency code."
@@ -29,7 +33,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "If Show Me The Money can\u0027t go online to check this PC, its trial message now says so. Fixes a new PC sometimes starting on an emergency code. (version 2.4.14)"
+                        "notes":  "Game Help (F1) has a new, easier guide: what\u0027s on the screen, every button and key, every option, and each feature explained. (version 2.4.15)"
                     }
                 ]
 }
