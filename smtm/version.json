@@ -1,8 +1,12 @@
 {
-    "release":  "2.4.13",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.13/Show_Me_The_Money.exe",
-    "sha256":  "96d3e29b7cc199a5b1190234d8cde0e6897b665164fb9fe129ab37c64eb77938",
+    "release":  "2.4.14",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.14/Show_Me_The_Money.exe",
+    "sha256":  "8e476f357d074b80ebb24032189e73f764ec47fe3e5f36a42a3e6d2ac64ca0f5",
     "releases":  [
+                     {
+                         "version":  "2.4.14",
+                         "notes":  "If Show Me The Money can\u0027t go online to check this PC, its trial message now says so. Fixes a new PC sometimes starting on an emergency code."
+                     },
                      {
                          "version":  "2.4.13",
                          "notes":  "Works on smaller laptop screens: the screen warning now only shows below 1366x768 at 100% scaling (or 1080p above 150%), the same as Bingo."
@@ -25,7 +29,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "Works on smaller laptop screens: the screen warning now only shows below 1366x768 at 100% scaling (or 1080p above 150%), the same as Bingo. (version 2.4.13)"
+                        "notes":  "If Show Me The Money can\u0027t go online to check this PC, its trial message now says so. Fixes a new PC sometimes starting on an emergency code. (version 2.4.14)"
                     }
                 ]
 }
