@@ -1,8 +1,12 @@
 {
-    "release":  "2.4.15",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.15/Show_Me_The_Money.exe",
-    "sha256":  "2cec2cb88ffdc957414edb9697eadd42b4a3c1897317fb4e569db87172ce3611",
+    "release":  "2.4.16",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.16/Show_Me_The_Money.exe",
+    "sha256":  "dce7477cc6cd62ef2d03d48a61ef87a401a2afcacc6b6192f760851832a2d1bf",
     "releases":  [
+                     {
+                         "version":  "2.4.16",
+                         "notes":  "Show Me The Money can now be told that an update is required. A copy that needs one asks to update when it starts and closes without it."
+                     },
                      {
                          "version":  "2.4.15",
                          "notes":  "Game Help (F1) has a new, easier guide: what\u0027s on the screen, every button and key, every option, and each feature explained."
@@ -33,7 +37,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "Game Help (F1) has a new, easier guide: what\u0027s on the screen, every button and key, every option, and each feature explained. (version 2.4.15)"
+                        "notes":  "Show Me The Money can now be told that an update is required. A copy that needs one asks to update when it starts and closes without it. (version 2.4.16)"
                     }
                 ]
 }
