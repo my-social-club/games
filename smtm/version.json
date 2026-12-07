@@ -1,8 +1,12 @@
 {
-    "release":  "2.4.16",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.16/Show_Me_The_Money.exe",
-    "sha256":  "dce7477cc6cd62ef2d03d48a61ef87a401a2afcacc6b6192f760851832a2d1bf",
+    "release":  "2.4.17",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.17/Show_Me_The_Money.exe",
+    "sha256":  "8785d58db6509c6b0e0f5505a3b398f725b08582145a63755f5dd27915d0ec03",
     "releases":  [
+                     {
+                         "version":  "2.4.17",
+                         "notes":  "Show Me The Money 2.4.17"
+                     },
                      {
                          "version":  "2.4.16",
                          "notes":  "Show Me The Money can now be told that an update is required. A copy that needs one asks to update when it starts and closes without it."
@@ -37,7 +41,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "Show Me The Money can now be told that an update is required. A copy that needs one asks to update when it starts and closes without it. (version 2.4.16)"
+                        "notes":  "Show Me The Money 2.4.17 (version 2.4.17)"
                     }
                 ]
 }
