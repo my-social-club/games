@@ -1,8 +1,12 @@
 {
-    "release":  "2.4.17",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.17/Show_Me_The_Money.exe",
-    "sha256":  "8785d58db6509c6b0e0f5505a3b398f725b08582145a63755f5dd27915d0ec03",
+    "release":  "2.4.18",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.18/Show_Me_The_Money.exe",
+    "sha256":  "2f809451d843db93900f5213a4a8ae10fe55f380dc2912f74e7887cd4f01b90a",
     "releases":  [
+                     {
+                         "version":  "2.4.18",
+                         "notes":  "Shuffling now looks like a real shuffle: the cards are swept into a pile of big cards, riffled twice, and dealt back to their places in the grid."
+                     },
                      {
                          "version":  "2.4.17",
                          "notes":  "Show Me The Money 2.4.17"
@@ -41,7 +45,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "Show Me The Money 2.4.17 (version 2.4.17)"
+                        "notes":  "Shuffling now looks like a real shuffle: the cards are swept into a pile of big cards, riffled twice, and dealt back to their places in the grid. (version 2.4.18)"
                     }
                 ]
 }
