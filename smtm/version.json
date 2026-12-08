@@ -1,8 +1,12 @@
 {
-    "release":  "2.4.18",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.18/Show_Me_The_Money.exe",
-    "sha256":  "2f809451d843db93900f5213a4a8ae10fe55f380dc2912f74e7887cd4f01b90a",
+    "release":  "2.4.19",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.19/Show_Me_The_Money.exe",
+    "sha256":  "05d27c8b56da62a2b770fbaadc21c8a06df69f2b380ce1bade2907f07c7472ee",
     "releases":  [
+                     {
+                         "version":  "2.4.19",
+                         "notes":  "Event banners: before the first card, the players\u0027 display counts down to coming events - a picture, text, or both - showing each in turn. Events can repeat (weekly, monthly and more). Set them up on the Event Banners tab of Options."
+                     },
                      {
                          "version":  "2.4.18",
                          "notes":  "Shuffling now looks like a real shuffle: the cards are swept into a pile of big cards, riffled twice, and dealt back to their places in the grid."
@@ -45,7 +49,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "Shuffling now looks like a real shuffle: the cards are swept into a pile of big cards, riffled twice, and dealt back to their places in the grid. (version 2.4.18)"
+                        "notes":  "Event banners: before the first card, the players\u0027 display counts down to coming events - a picture, text, or both - showing each in turn. Events can repeat (weekly, monthly and more). Set them up on the Event Banners tab of Options. (version 2.4.19)"
                     }
                 ]
 }
