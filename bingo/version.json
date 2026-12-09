@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.61",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.61/Bingo.exe",
-    "sha256":  "8f50383ee120d00849e5b3b87dd6598d828104caab3b978809e253ca87ab7653",
-    "notes":  "Recent changes:\n1.0.61: Event banners: before the first ball, the hall view counts\n        down to coming events - a picture, text, or both - showing\n        each in turn. Events can repeat (weekly, monthly and more).\n        Set them up with Event Banners... in Options.\n1.0.60: Bingo can now be told that an update is required. A copy that\n        needs one asks to update when it starts and closes without it.\n1.0.59: With only one session set up, Bingo uses it at startup without\n        showing the session screen\n1.0.58: Print a cue sheet of each session\u0027s games (1, 2 or 4 to a\n        sheet, with an optional back), and a hall setup guide in Help",
+    "version":  "1.0.62",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.62/Bingo.exe",
+    "sha256":  "9a256dfc8c90790dd0603054d54a91763fc3920429c36712e2c6ebb264a9cc97",
+    "notes":  "Recent changes:\n1.0.62: No Session asks for the pattern (with Bonus Ball) right away\n1.0.61: Event banners: before the first ball, the hall view counts\n        down to coming events - a picture, text, or both - showing\n        each in turn. Events can repeat (weekly, monthly and more).\n        Set them up with Event Banners... in Options.\n1.0.60: Bingo can now be told that an update is required. A copy that\n        needs one asks to update when it starts and closes without it.\n1.0.59: With only one session set up, Bingo uses it at startup without\n        showing the session screen",
     "history":  [
+                    {
+                        "version":  "1.0.62",
+                        "notes":  "No Session asks for the pattern (with Bonus Ball) right away"
+                    },
                     {
                         "version":  "1.0.61",
                         "notes":  "Event banners: before the first ball, the hall view counts down to coming events - a picture, text, or both - showing each in turn. Events can repeat (weekly, monthly and more). Set them up with Event Banners... in Options."
