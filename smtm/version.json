@@ -1,8 +1,12 @@
 {
-    "release":  "2.4.19",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.19/Show_Me_The_Money.exe",
-    "sha256":  "05d27c8b56da62a2b770fbaadc21c8a06df69f2b380ce1bade2907f07c7472ee",
+    "release":  "2.4.20",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.20/Show_Me_The_Money.exe",
+    "sha256":  "889d4cda4646cf508fe34609fd419ec70e9d42d89a9792a7e6e17199543ae026",
     "releases":  [
+                     {
+                         "version":  "2.4.20",
+                         "notes":  "Shuffling has more to watch: after the riffles, the cards get an overhand shuffle and a three-way cut before they are dealt back to the grid."
+                     },
                      {
                          "version":  "2.4.19",
                          "notes":  "Event banners: before the first card, the players\u0027 display counts down to coming events - a picture, text, or both - showing each in turn. Events can repeat (weekly, monthly and more). Set them up on the Event Banners tab of Options."
@@ -49,7 +53,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "Event banners: before the first card, the players\u0027 display counts down to coming events - a picture, text, or both - showing each in turn. Events can repeat (weekly, monthly and more). Set them up on the Event Banners tab of Options. (version 2.4.19)"
+                        "notes":  "Shuffling has more to watch: after the riffles, the cards get an overhand shuffle and a three-way cut before they are dealt back to the grid. (version 2.4.20)"
                     }
                 ]
 }
