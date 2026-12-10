@@ -1,8 +1,12 @@
 {
-    "release":  "2.4.21",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.21/Show_Me_The_Money.exe",
-    "sha256":  "f6d95b420b878150db637d12924ae9050597ef84a79a631aeb982d6d35d11a60",
+    "release":  "2.4.22",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.22/Show_Me_The_Money.exe",
+    "sha256":  "4118c0a229de32f8b4871fb04538ac76d8f07cd734f4e3fb7c67fe43d7a404a1",
     "releases":  [
+                     {
+                         "version":  "2.4.22",
+                         "notes":  "Bonus card: when the bonus card is called, a BONUS CARD! banner flashes over it in the last card drawn spot and in the Bonus Card box."
+                     },
                      {
                          "version":  "2.4.21",
                          "notes":  "Bonus card: when it is drawn, it shows first in the last card drawn spot, marked BONUS CARD!, then drops into the Bonus Card box, and the last card drawn spot goes back to the card back."
@@ -57,7 +61,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "Bonus card: when it is drawn, it shows first in the last card drawn spot, marked BONUS CARD!, then drops into the Bonus Card box, and the last card drawn spot goes back to the card back. (version 2.4.21)"
+                        "notes":  "Bonus card: when the bonus card is called, a BONUS CARD! banner flashes over it in the last card drawn spot and in the Bonus Card box. (version 2.4.22)"
                     }
                 ]
 }
