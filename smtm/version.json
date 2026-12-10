@@ -1,8 +1,12 @@
 {
-    "release":  "2.4.20",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.20/Show_Me_The_Money.exe",
-    "sha256":  "889d4cda4646cf508fe34609fd419ec70e9d42d89a9792a7e6e17199543ae026",
+    "release":  "2.4.21",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.21/Show_Me_The_Money.exe",
+    "sha256":  "f6d95b420b878150db637d12924ae9050597ef84a79a631aeb982d6d35d11a60",
     "releases":  [
+                     {
+                         "version":  "2.4.21",
+                         "notes":  "Bonus card: when it is drawn, it shows first in the last card drawn spot, marked BONUS CARD!, then drops into the Bonus Card box, and the last card drawn spot goes back to the card back."
+                     },
                      {
                          "version":  "2.4.20",
                          "notes":  "Shuffling has more to watch: after the riffles, the cards get an overhand shuffle and a three-way cut before they are dealt back to the grid."
@@ -53,7 +57,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "Shuffling has more to watch: after the riffles, the cards get an overhand shuffle and a three-way cut before they are dealt back to the grid. (version 2.4.20)"
+                        "notes":  "Bonus card: when it is drawn, it shows first in the last card drawn spot, marked BONUS CARD!, then drops into the Bonus Card box, and the last card drawn spot goes back to the card back. (version 2.4.21)"
                     }
                 ]
 }
