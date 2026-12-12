@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.63",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.63/Bingo.exe",
-    "sha256":  "eb7a788a2f47f26ff84153506f53294d56c9e99b7af79b6067752f8c829638da",
-    "notes":  "Recent changes:\n1.0.63: Check Card is grayed out while the card library has no cards\n1.0.62: No Session asks for the pattern (with Bonus Ball) right away\n1.0.61: Event banners: before the first ball, the hall view counts\n        down to coming events - a picture, text, or both - showing\n        each in turn. Events can repeat (weekly, monthly and more).\n        Set them up with Event Banners... in Options.\n1.0.60: Bingo can now be told that an update is required. A copy that\n        needs one asks to update when it starts and closes without it.",
+    "version":  "1.0.64",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.64/Bingo.exe",
+    "sha256":  "87422ef71ce6f5e642b5f60a27a1fc878cbe044a5d7acade4f00af51a6a10289",
+    "notes":  "Recent changes:\n1.0.64: Check Card shows the winning ball as a ball, and says a\n        double-click shows a listed card\n1.0.63: Check Card is grayed out while the card library has no cards\n1.0.62: No Session asks for the pattern (with Bonus Ball) right away\n1.0.61: Event banners: before the first ball, the hall view counts\n        down to coming events - a picture, text, or both - showing\n        each in turn. Events can repeat (weekly, monthly and more).\n        Set them up with Event Banners... in Options.",
     "history":  [
+                    {
+                        "version":  "1.0.64",
+                        "notes":  "Check Card shows the winning ball as a ball, and says a double-click shows a listed card"
+                    },
                     {
                         "version":  "1.0.63",
                         "notes":  "Check Card is grayed out while the card library has no cards"
