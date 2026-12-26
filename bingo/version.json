@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.64",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.64/Bingo.exe",
-    "sha256":  "87422ef71ce6f5e642b5f60a27a1fc878cbe044a5d7acade4f00af51a6a10289",
-    "notes":  "Recent changes:\n1.0.64: Check Card shows the winning ball as a ball, and says a\n        double-click shows a listed card\n1.0.63: Check Card is grayed out while the card library has no cards\n1.0.62: No Session asks for the pattern (with Bonus Ball) right away\n1.0.61: Event banners: before the first ball, the hall view counts\n        down to coming events - a picture, text, or both - showing\n        each in turn. Events can repeat (weekly, monthly and more).\n        Set them up with Event Banners... in Options.",
+    "version":  "1.0.65",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.65/Bingo.exe",
+    "sha256":  "cb079e111501b1ea16e69a32afea31cb2fac21c165daa85aaa3c87068dc160a8",
+    "notes":  "Recent changes:\n1.0.65: Printed cards: equal gaps between the cards, and cut lines on\n        all four sides. Printing and saving a PDF show their progress,\n        and can be cancelled.\n1.0.64: Check Card shows the winning ball as a ball, and says a\n        double-click shows a listed card\n1.0.63: Check Card is grayed out while the card library has no cards\n1.0.62: No Session asks for the pattern (with Bonus Ball) right away",
     "history":  [
+                    {
+                        "version":  "1.0.65",
+                        "notes":  "Printed cards: equal gaps between the cards, and cut lines on all four sides. Printing and saving a PDF show their progress, and can be cancelled."
+                    },
                     {
                         "version":  "1.0.64",
                         "notes":  "Check Card shows the winning ball as a ball, and says a double-click shows a listed card"
