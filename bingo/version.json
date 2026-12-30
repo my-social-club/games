@@ -1,9 +1,13 @@
 {
-    "version":  "1.0.65",
-    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.65/Bingo.exe",
-    "sha256":  "cb079e111501b1ea16e69a32afea31cb2fac21c165daa85aaa3c87068dc160a8",
-    "notes":  "Recent changes:\n1.0.65: Printed cards: equal gaps between the cards, and cut lines on\n        all four sides. Printing and saving a PDF show their progress,\n        and can be cancelled.\n1.0.64: Check Card shows the winning ball as a ball, and says a\n        double-click shows a listed card\n1.0.63: Check Card is grayed out while the card library has no cards\n1.0.62: No Session asks for the pattern (with Bonus Ball) right away",
+    "version":  "1.0.66",
+    "url":  "https://github.com/my-social-club/games/releases/download/bingo-v1.0.66/Bingo.exe",
+    "sha256":  "21d2398d203f124792ef6467d858f7b0c8b05b64c054dbc867d67132c1589575",
+    "notes":  "Recent changes:\n1.0.66: Printed cards: only three cuts to free all four cards on a\n        page, and the cards are a little bigger. Print a saved PDF at\n        Actual size.\n1.0.65: Printed cards: equal gaps between the cards, and cut lines on\n        all four sides. Printing and saving a PDF show their progress,\n        and can be cancelled.\n1.0.64: Check Card shows the winning ball as a ball, and says a\n        double-click shows a listed card\n1.0.63: Check Card is grayed out while the card library has no cards",
     "history":  [
+                    {
+                        "version":  "1.0.66",
+                        "notes":  "Printed cards: only three cuts to free all four cards on a page, and the cards are a little bigger. Print a saved PDF at Actual size."
+                    },
                     {
                         "version":  "1.0.65",
                         "notes":  "Printed cards: equal gaps between the cards, and cut lines on all four sides. Printing and saving a PDF show their progress, and can be cancelled."
