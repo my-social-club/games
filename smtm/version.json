@@ -1,8 +1,12 @@
 {
-    "release":  "2.4.22",
-    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.22/Show_Me_The_Money.exe",
-    "sha256":  "4118c0a229de32f8b4871fb04538ac76d8f07cd734f4e3fb7c67fe43d7a404a1",
+    "release":  "2.4.23",
+    "url":  "https://github.com/my-social-club/games/releases/download/smtm-v2.4.23/Show_Me_The_Money.exe",
+    "sha256":  "cca6306a473b3364b5cdb7dbc08018b4e2fe7174bbdc7da999304c9aa9d658f2",
     "releases":  [
+                     {
+                         "version":  "2.4.23",
+                         "notes":  "Jokers: when Count Jokers Drawn is off, the jokers now still show in the card grid. The option only decides whether they add to the card count."
+                     },
                      {
                          "version":  "2.4.22",
                          "notes":  "Bonus card: when the bonus card is called, a BONUS CARD! banner flashes over it in the last card drawn spot and in the Bonus Card box."
@@ -61,7 +65,7 @@
     "history":  [
                     {
                         "version":  "400",
-                        "notes":  "Bonus card: when the bonus card is called, a BONUS CARD! banner flashes over it in the last card drawn spot and in the Bonus Card box. (version 2.4.22)"
+                        "notes":  "Jokers: when Count Jokers Drawn is off, the jokers now still show in the card grid. The option only decides whether they add to the card count. (version 2.4.23)"
                     }
                 ]
 }
